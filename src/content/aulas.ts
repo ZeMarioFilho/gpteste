@@ -18,105 +18,38 @@ export type Aula = {
   status: "disponivel" | "em-construcao";
 };
 
-export const aulas: Aula[] = [
-  {
-    slug: "aula-1",
-    number: 1,
-    title: "IA, Sociedade e Poder Algorítmico",
-    description: "A inteligência artificial integra silenciosamente atividades cotidianas, de buscas e recomendações a deslocamentos, consumo e decisões financeiras. Mais do que automatizar tarefas, ela funciona como infraestrutura sociotécnica: medeia o acesso à informação e participa da organização de comportamentos e relações sociais. Ao analisar cliques, preferências e tempo de uso, plataformas personalizam experiências e antecipam interesses, atendendo também a objetivos de engajamento, retenção e monetização da atenção. A aula discute como recomendações influenciam escolhas, como dados e infraestrutura concentram poder e quais desafios surgem para a autonomia, a privacidade e a responsabilidade social. A expansão da IA generativa acrescenta a reflexão sobre autoria, criatividade e pensamento crítico: ampliar capacidades humanas ou terceirizar parte do pensamento?",
-    topics: [
-      "IA como infraestrutura invisível da vida cotidiana",
-      "Da busca ativa à recomendação automatizada",
-      "Dados, perfis comportamentais e personalização",
-      "Economia da atenção e objetivos das plataformas",
-      "Bolhas algorítmicas, diversidade informacional e influência",
-      "Poder das plataformas, opacidade e concentração de dados",
-      "Autonomia, vigilância e responsabilidade social",
-      "IA generativa, autoria, criatividade e pensamento crítico",
-    ],
-    slidesKey: "aula-1-slides",
-    materials: [
-      { title: "Vídeo-resumo da Aula 01", description: "Síntese da aula em vídeo curto.", linkKey: "aula-1-video-resumo" },
-      { title: "Áudio da Aula 01", description: "Os conteúdos da aula em formato de áudio.", linkKey: "aula-1-audio" },
-      { title: "Infográfico", description: "Os principais conceitos da aula em uma imagem.", linkKey: "aula-1-infografico" },
-      { title: "Mapa mental", description: "A organização dos temas da aula.", linkKey: "aula-1-mapa-mental" },
-    ],
-    caseStudies: [],
-    extras: [
-      { title: "Beware online ‘filter bubbles’ — Eli Pariser (TED)", description: "Sugestão de vídeo: personalização de notícias e resultados, diversidade de perspectivas e debate público.", linkKey: "aula-1-video-bolhas" },
-      { title: "The Rise of Surveillance Capitalism — Mark Weinstein (TEDx)", description: "Sugestão de vídeo: coleta e monetização de dados pessoais, privacidade e poder das plataformas.", linkKey: "aula-1-video-vigilancia" },
-      { title: "How to Build your Critical AI Thinking Wheel? — Alex Jaimes (TEDx)", description: "Sugestão de vídeo: pensamento crítico no uso da IA e reflexão sobre decisões mediadas por algoritmos.", linkKey: "aula-1-video-pensamento" },
-    ],
-    isSample: false,
-    chapter: 1, weekday: "Sexta", date: "23/10", time: "19h às 22h", status: "disponivel",
-  },
-  {
-    slug: "aula-2",
-    number: 2,
-    title: "Viés Algorítmico, Fairness e Discriminação",
-    description: "Algoritmos são frequentemente vistos como neutros, mas aprendem com dados históricos produzidos por pessoas, instituições e sistemas que fazem parte de uma sociedade com desigualdades. A aula examina o mito da neutralidade algorítmica: as escolhas humanas por trás dos sistemas, os limites da objetividade matemática e as fontes de viés ao longo do ciclo de vida dos dados e modelos. Discute como o viés se torna discriminação, quem tende a ser mais prejudicado e como isso amplia desigualdades sociais. Em seguida, apresenta Fairness, FAT/ML e os dilemas de definir justiça algorítmica, com casos reais de IA na saúde e no policiamento preditivo. Por fim, reflete sobre responsabilidade social: práticas para desenvolvimento e uso responsável, os limites do sonho de algoritmos neutros e o caminho possível rumo a uma IA mais justa.",
-    topics: [
-      "O mito da neutralidade algorítmica",
-      "As escolhas humanas por trás dos algoritmos",
-      "Objetividade matemática não garante justiça",
-      "Como algoritmos reproduzem desigualdades",
-      "Principais fontes de viés: dados, projeto e uso",
-      "Quando o viés se torna discriminação",
-      "Quem tende a ser mais prejudicado",
-      "Fairness, FAT/ML e as medidas de justiça algorítmica",
-      "Casos reais: IA na saúde e policiamento preditivo",
-      "Responsabilidade social e práticas para uma IA mais justa",
-    ],
-    slidesKey: "aula-2-slides",
-    materials: [
-      { title: "Vídeo-resumo da Aula 02", description: "Síntese da aula em vídeo curto.", linkKey: "aula-2-video-resumo" },
-      { title: "Áudio da Aula 02", description: "Os conteúdos da aula em formato de áudio.", linkKey: "aula-2-audio" },
-      { title: "Infográfico", description: "Os principais conceitos da aula em uma imagem.", linkKey: "aula-2-infografico" },
-      { title: "Mapa mental", description: "A organização dos temas da aula.", linkKey: "aula-2-mapa-mental" },
-    ],
-    caseStudies: [],
-    extras: [],
-    isSample: false,
-    chapter: 2, weekday: "Quinta", date: "29/10", time: "19h às 22h", status: "disponivel",
-  },
-  {
-    slug: "aula-3",
-    number: 3,
-    title: "Responsabilidade (Accountability), Transparência (FAT/ML) e Explainable AI (XAI)",
-    description: "A aula discute como construir confiança em sistemas inteligentes cujas decisões nem sempre conseguimos compreender. Examina a opacidade das caixas-pretas algorítmicas, seus riscos e as contribuições da Explainable AI (XAI) para tornar decisões mais compreensíveis, incluindo os limites das explicações. Apresenta a transparência como algo que vai além de abrir o código: envolve conhecer dados, critérios, limitações e possibilidades de revisão e contestação. Ao abordar accountability, reflete sobre quem deve responder pelas decisões da IA e sobre a importância de uma supervisão humana significativa. Casos de aplicação, auditoria algorítmica e atividades práticas ajudam a discutir a relação entre eficiência, explicabilidade e responsabilidade social.",
-    topics: [
-      "Confiança em sistemas inteligentes e decisões automatizadas",
-      "Caixas-pretas algorítmicas e os riscos da opacidade",
-      "Explainable AI (XAI): decisões compreensíveis",
-      "Técnicas e abordagens de explicabilidade",
-      "Os limites das explicações algorítmicas",
-      "Transparência além da abertura do código",
-      "Accountability: responsabilidade e prestação de contas",
-      "Supervisão humana e automação acrítica",
-      "Auditoria algorítmica e aplicações em decisões sobre pessoas",
-      "Eficiência versus transparência e construção de uma IA confiável",
-    ],
-    slidesKey: "aula-3-slides",
-    materials: [
-      { title: "Vídeo-resumo da Aula 03", description: "Síntese da aula em vídeo curto.", linkKey: "aula-3-video-resumo" },
-      { title: "Áudio da Aula 03", description: "Os conteúdos da aula em formato de áudio.", linkKey: "aula-3-audio" },
-      { title: "Infográfico", description: "Os principais conceitos da aula em uma imagem.", linkKey: "aula-3-infografico" },
-      { title: "Mapa mental", description: "A organização dos temas da aula.", linkKey: "aula-3-mapa-mental" },
-    ],
-    caseStudies: [],
-    extras: [],
-    isSample: false,
-    chapter: 3, weekday: "Sábado", date: "31/10", time: "08h às 12h", status: "disponivel",
-  },
-  ...([
-    [4, "Privacidade, Vigilância e LGPD", "Sábado", "31/10", "13h às 17h"],
-    [5, "IA, Trabalho e Transformação Profissional", "Quinta", "05/11", "19h às 22h"],
-    [6, "Governança, Regulação e IA Responsável", null, null, null],
-  ] as const).map(([n, title, weekday, date, time]): Aula => ({
-    slug: `aula-${n}`, number: n, title, description: "", topics: [], materials: [], caseStudies: [], extras: [],
-    isSample: false, chapter: n, weekday, date, time, status: "em-construcao",
-  })),
-];
+const materiaisPadrao = (n: number): AulaResource[] => {
+  const nn = String(n).padStart(2, "0");
+  return [
+    { title: `Vídeo-resumo da Aula ${nn}`, description: "Síntese da aula em vídeo curto.", linkKey: `aula-${n}-video-resumo` },
+    { title: `Áudio da Aula ${nn}`, description: "Os conteúdos da aula em formato de áudio.", linkKey: `aula-${n}-audio` },
+    { title: "Infográfico", description: "Os principais conceitos da aula em uma imagem.", linkKey: `aula-${n}-infografico` },
+    { title: "Mapa mental", description: "A organização dos temas da aula.", linkKey: `aula-${n}-mapa-mental` },
+  ];
+};
+
+export const aulas: Aula[] = ([
+  [1, "Sexta", "13/11", "19h às 22h"],
+  [2, "Sábado", "14/11", "08h às 12h30"],
+  [3, "Sexta", "27/11", "19h às 22h"],
+  [4, "Sábado", "28/11", "08h às 12h30"],
+] as const).map(([n, weekday, date, time]): Aula => ({
+  slug: `aula-${n}`,
+  number: n,
+  title: `Aula ${n} — título a definir`,
+  description: "Descrição da aula em preparação.",
+  topics: [],
+  slidesKey: `aula-${n}-slides`,
+  materials: materiaisPadrao(n),
+  caseStudies: [],
+  extras: [],
+  isSample: true,
+  chapter: n,
+  weekday,
+  date,
+  time,
+  status: "disponivel",
+}));
 
 export const aulasDisponiveis = aulas.filter((a) => a.status === "disponivel");
 

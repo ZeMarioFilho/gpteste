@@ -17,7 +17,7 @@ export function TitlePage({ section }: { section: Section }) {
       </div>
       <figure className="title-page-stage" aria-label="Capa do e-book em destaque">
         <div className="title-page-book">
-          <img src={data.coverUrl} alt="Capa do e-book A Inteligência Invisível, de José Mário Souza" width={data.coverWidth} height={data.coverHeight} fetchPriority="high" />
+          <img src={data.coverUrl} alt="Capa do e-book Gerenciamento de Projetos com Ênfase em Teste, de José Mário Souza" width={data.coverWidth} height={data.coverHeight} fetchPriority="high" />
         </div>
       </figure>
     </div>
