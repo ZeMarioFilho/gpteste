@@ -19,7 +19,7 @@ export const Route = createFileRoute("/ebook/$capitulo/$secao")({
   head: ({ loaderData }) => ({
     meta: [
       { title: `${loaderData?.title ?? "Seção"} — E-book` },
-      { name: "description", content: `${loaderData?.title ?? "Seção"} do e-book Ética e Implicações Sociais da IA.` },
+      { name: "description", content: `${loaderData?.title ?? "Seção"} do e-book Gerenciamento de Projetos com Ênfase em Teste.` },
       { property: "og:title", content: `${loaderData?.title ?? "Seção"} — E-book` },
       { property: "og:description", content: "Seção do e-book da disciplina." },
       { property: "og:type", content: "article" },

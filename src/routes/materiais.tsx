@@ -10,7 +10,7 @@ export const Route = createFileRoute("/materiais")({
   }),
   head: () => ({
     meta: [
-      { title: "Materiais — Ética e Implicações Sociais da IA" },
+      { title: "Materiais — Gerenciamento de Projetos com Ênfase em Teste" },
       { name: "description", content: "E-book, slides, estudos de caso, leituras, atividades e vídeos da disciplina." },
       { property: "og:title", content: "Biblioteca de materiais" },
       { property: "og:description", content: "Consulte e baixe os materiais da disciplina." },

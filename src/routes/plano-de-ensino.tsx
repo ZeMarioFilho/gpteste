@@ -5,9 +5,9 @@ import { MaterialAction, PageHeader } from "@/components/portal/MaterialAction";
 export const Route = createFileRoute("/plano-de-ensino")({
   head: () => ({
     meta: [
-      { title: "Plano de Ensino — Ética e Implicações Sociais da IA" },
-      { name: "description", content: "Ementa, conteúdo programático e bibliografia básica da disciplina Ética e Implicações Sociais da IA." },
-      { property: "og:title", content: "Plano de Ensino — Ética e Implicações Sociais da IA" },
+      { title: "Plano de Ensino — Gerenciamento de Projetos com Ênfase em Teste" },
+      { name: "description", content: "Ementa, conteúdo programático e bibliografia básica da disciplina Gerenciamento de Projetos com Ênfase em Teste." },
+      { property: "og:title", content: "Plano de Ensino — Gerenciamento de Projetos com Ênfase em Teste" },
       { property: "og:description", content: "Ementa, conteúdo programático e bibliografia básica da disciplina." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

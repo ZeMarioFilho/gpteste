@@ -5,7 +5,7 @@ export const Route = createFileRoute("/ebook/busca")({
   validateSearch: (s: Record<string, unknown>) => ({ q: typeof s["q"] === "string" ? s["q"] : "" }),
   head: () => ({
     meta: [
-      { title: "Busca no e-book — Ética e Implicações Sociais da IA" },
+      { title: "Busca no e-book — Gerenciamento de Projetos com Ênfase em Teste" },
       { name: "description", content: "Resultados da busca no texto do e-book." },
       { property: "og:title", content: "Busca no e-book" },
       { property: "og:description", content: "Resultados da busca no texto do e-book." },

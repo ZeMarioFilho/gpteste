@@ -11,7 +11,7 @@ export const Route = createFileRoute("/aulas/$aula")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.title ?? "Aula"} — Ética e Implicações Sociais da IA` },
+      { title: `${loaderData?.title ?? "Aula"} — Gerenciamento de Projetos com Ênfase em Teste` },
       { name: "description", content: loaderData?.description ?? "Aula da disciplina." },
       { property: "og:title", content: loaderData?.title ?? "Aula" },
       { property: "og:description", content: loaderData?.description ?? "Aula da disciplina." },

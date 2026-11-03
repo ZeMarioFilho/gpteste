@@ -10,10 +10,10 @@ import { planoDeEnsino as plano } from "@/content/plano-de-ensino";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ética e Implicações Sociais da IA — Portal da Disciplina" },
-      { name: "description", content: "E-book, aulas, materiais e referências da disciplina Ética e Implicações Sociais da Inteligência Artificial." },
-      { property: "og:title", content: "Ética e Implicações Sociais da IA — Portal da Disciplina" },
-      { property: "og:description", content: "Compreender a inteligência artificial é também compreender a sociedade que ela transforma." },
+      { title: "Gerenciamento de Projetos com Ênfase em Teste — Portal da Disciplina" },
+      { name: "description", content: "E-book, aulas, materiais e referências da disciplina Gerenciamento de Projetos com Ênfase em Teste." },
+      { property: "og:title", content: "Gerenciamento de Projetos com Ênfase em Teste — Portal da Disciplina" },
+      { property: "og:description", content: "Planejar, executar e controlar projetos com a qualidade verificada a cada entrega." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -27,10 +27,10 @@ function Index() {
       <section className="relative overflow-hidden bg-hero text-navy-foreground">
         <div className="neural-lines absolute inset-0 opacity-40" aria-hidden />
         <div className="relative mx-auto max-w-6xl px-5 py-24 md:py-32">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-lavender">Disciplina de pós-graduação</p>
-          <h1 className="mt-4 max-w-3xl text-5xl leading-[1.05] md:text-7xl">Ética e Implicações Sociais da IA</h1>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-lavender">Especialização em Teste e Qualidade de Software</p>
+          <h1 className="mt-4 max-w-3xl text-5xl leading-[1.05] md:text-7xl">Gerenciamento de Projetos com Ênfase em Teste</h1>
           <p className="mt-6 max-w-xl text-xl text-navy-foreground/85">
-            Compreender a inteligência artificial é também compreender a sociedade que ela transforma.
+            Planejar, executar e controlar projetos com a qualidade verificada a cada entrega.
           </p>
           <p className="mt-6 flex items-center gap-3 text-sm font-medium tracking-wide text-navy-foreground/80">
             <span className="h-px w-8 bg-lavender" aria-hidden />

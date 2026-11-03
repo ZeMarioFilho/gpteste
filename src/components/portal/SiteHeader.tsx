@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X, ListChecks } from "lucide-react";
 import { useState } from "react";
 
 const nav = [
@@ -18,8 +18,8 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 bg-navy text-navy-foreground shadow-sm">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
         <Link to="/" className="flex items-center gap-2 font-display text-lg leading-tight" onClick={() => setOpen(false)}>
-          <Sparkles className="size-5 text-lavender" aria-hidden />
-          <span>Ética e Implicações Sociais da IA</span>
+          <ListChecks className="size-5 text-lavender" aria-hidden />
+          <span>GP <span className="text-lavender">&amp;</span> Teste</span>
         </Link>
         <nav aria-label="Principal" className="hidden md:flex md:gap-1">
           {nav.map((n) => (
@@ -55,8 +55,8 @@ export function SiteFooter() {
     <footer className="mt-auto bg-navy text-navy-foreground/80">
       <div className="mx-auto grid max-w-6xl gap-6 px-5 py-10 md:grid-cols-2">
         <div>
-          <p className="font-display text-lg text-navy-foreground">Ética e Implicações Sociais da Inteligência Artificial</p>
-          <p className="mt-2 text-sm">Disciplina de pós-graduação. Portal de acesso público aos conteúdos.</p>
+          <p className="font-display text-lg text-navy-foreground">Gerenciamento de Projetos com Ênfase em Teste</p>
+          <p className="mt-2 text-sm">Especialização em Teste e Qualidade de Software. Portal de acesso público aos conteúdos.</p>
         </div>
         <div className="text-sm md:text-right">
           <p>Conteúdo produzido pelo Prof. José Mário Souza · 2026</p>

@@ -6,9 +6,9 @@ import { PageHeader } from "@/components/portal/MaterialAction";
 export const Route = createFileRoute("/aulas/")({
   head: () => ({
     meta: [
-      { title: "Aulas — Ética e Implicações Sociais da IA" },
+      { title: "Aulas — Gerenciamento de Projetos com Ênfase em Teste" },
       { name: "description", content: "Aulas da disciplina com resumos, conteúdos, slides e vídeos complementares." },
-      { property: "og:title", content: "Aulas — Ética e Implicações Sociais da IA" },
+      { property: "og:title", content: "Aulas — Gerenciamento de Projetos com Ênfase em Teste" },
       { property: "og:description", content: "Resumos, conteúdos, slides e vídeos complementares de cada aula." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
