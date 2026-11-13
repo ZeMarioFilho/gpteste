@@ -3,7 +3,7 @@ slug: abertura
 number: 0
 title: "Abertura"
 kind: front
-sample: true
+sample: false
 start: apresentacao
 centered: folha-de-rosto
 ---

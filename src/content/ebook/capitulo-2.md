@@ -2,7 +2,7 @@
 slug: capitulo-2
 number: 2
 title: "Capítulo 2 - Planejamento e Estruturação de Projetos de Teste"
-sample: true
+sample: false
 ---
 
 # 2. Planejamento e Estruturação de Projetos de Teste

@@ -2,7 +2,7 @@
 slug: capitulo-1
 number: 1
 title: "Capítulo 1 - Fundamentos do Gerenciamento de Projetos de Teste"
-sample: true
+sample: false
 ---
 
 # 1. Fundamentos do Gerenciamento de Projetos de Teste
