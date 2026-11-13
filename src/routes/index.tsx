@@ -1,19 +1,13 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, Library } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { aulas } from "@/content/aulas";
-import { AulaCards } from "@/components/portal/AulaCard";
-import { recentes } from "@/content/materiais";
-import { MaterialAction } from "@/components/portal/MaterialAction";
-import { planoDeEnsino as plano } from "@/content/plano-de-ensino";
+import { ArrowRight, BookOpen, CalendarDays, FileText, Library } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Gerenciamento de Projetos com Ênfase em Teste — Portal da Disciplina" },
-      { name: "description", content: "E-book, aulas, materiais e referências da disciplina Gerenciamento de Projetos com Ênfase em Teste." },
+      { name: "description", content: "E-book, aulas, materiais e plano de ensino da disciplina Gerenciamento de Projetos com Ênfase em Teste." },
       { property: "og:title", content: "Gerenciamento de Projetos com Ênfase em Teste — Portal da Disciplina" },
-      { property: "og:description", content: "Planejar, executar e controlar projetos com a qualidade verificada a cada entrega." },
+      { property: "og:description", content: "Do planejamento à governança de projetos de qualidade de software." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -21,67 +15,46 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const cards = [
+  { to: "/ebook", icon: BookOpen, title: "E-book", text: "Leia o livro da disciplina por capítulo, com sumário e busca." },
+  { to: "/aulas", icon: CalendarDays, title: "Aulas", text: "Datas, horários e conteúdos dos quatro encontros." },
+  { to: "/materiais", icon: Library, title: "Materiais", text: "Slides, áudios, vídeos, infográficos e mapas mentais." },
+  { to: "/plano-de-ensino", icon: FileText, title: "Plano de Ensino", text: "Ementa, conteúdo programático e bibliografia." },
+] as const;
+
 function Index() {
   return (
     <>
       <section className="relative overflow-hidden bg-hero text-navy-foreground">
         <div className="neural-lines absolute inset-0 opacity-40" aria-hidden />
-        <div className="relative mx-auto max-w-6xl px-5 py-24 md:py-32">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-lavender">Especialização em Teste e Qualidade de Software</p>
-          <h1 className="mt-4 max-w-3xl text-5xl leading-[1.05] md:text-7xl">Gerenciamento de Projetos com Ênfase em Teste</h1>
-          <p className="mt-6 max-w-xl text-xl text-navy-foreground/85">
-            Planejar, executar e controlar projetos com a qualidade verificada a cada entrega.
+        <div className="relative mx-auto max-w-6xl px-5 pb-36 pt-20 md:pt-28">
+          <p className="font-[family-name:var(--font-accent)] text-sm font-semibold uppercase tracking-[0.2em] text-navy-foreground/80">Especialização em Teste e Qualidade de Software</p>
+          <h1 className="mt-4 max-w-4xl text-6xl leading-[0.95] md:text-8xl">
+            Gerenciamento de Projetos <span className="text-lavender">com Ênfase em Teste</span>
+          </h1>
+          <p className="mt-6 max-w-xl font-[family-name:var(--font-accent)] text-xl italic text-navy-foreground/85">
+            Do planejamento à governança de projetos de qualidade de software
           </p>
           <p className="mt-6 flex items-center gap-3 text-sm font-medium tracking-wide text-navy-foreground/80">
             <span className="h-px w-8 bg-lavender" aria-hidden />
             Material elaborado pelo Prof. José Mário Souza
           </p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Button asChild size="lg" className="bg-lavender text-navy hover:bg-lavender/90">
-              <Link to="/ebook"><BookOpen /> Ler o e-book</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="border-navy-foreground/40 bg-transparent text-navy-foreground hover:bg-navy-foreground/10 hover:text-navy-foreground">
-              <Link to="/materiais"><Library /> Explorar materiais</Link>
-            </Button>
-          </div>
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-6xl px-5 py-16">
-        <div className="flex items-end justify-between gap-4">
-          <h2 className="text-3xl">Aulas</h2>
-          <Link to="/aulas" className="text-sm font-semibold text-primary hover:underline">Ver todas</Link>
-        </div>
-        <div className="mt-6"><AulaCards aulas={aulas} /></div>
-      </section>
-
-      <section className="bg-muted/60">
-        <div className="mx-auto w-full max-w-6xl px-5 py-16">
-          <h2 className="text-3xl">Materiais recentes</h2>
-          <ul className="mt-6 grid gap-6 md:grid-cols-3">
-            {recentes().map((m) => (
-              <li key={m.id} className="flex flex-col gap-3 border-l-2 border-primary pl-4">
-                <span className="text-xs font-semibold uppercase tracking-wide text-primary">{m.category}</span>
-                <span className="font-semibold">{m.title}</span>
-                <span className="text-sm text-muted-foreground">{m.description}</span>
-                <div className="mt-auto"><MaterialAction linkKey={m.linkKey} external={m.external} /></div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="mx-auto w-full max-w-6xl px-5 py-20">
-        <h2 className="text-3xl">Sobre a disciplina</h2>
-        <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-primary">{plano.curso} · {plano.cargaHoraria}</p>
-        <h3 className="mt-6 text-xl">Ementa</h3>
-        <p className="mt-2 text-lg leading-relaxed text-muted-foreground">{plano.ementa}</p>
-        <h3 className="mt-6 text-xl">Conteúdo programático</h3>
-        <ul className="mt-2 list-disc space-y-1 pl-6 text-muted-foreground">{plano.conteudo.map((c) => <li key={c}>{c}</li>)}</ul>
-        <div className="mt-8 flex flex-wrap items-center gap-3">
-          <Button asChild><Link to="/plano-de-ensino">Ver plano de ensino completo</Link></Button>
-          <MaterialAction linkKey={plano.linkKey} label="Baixar plano de ensino (PDF)" />
-        </div>
+      <section className="relative mx-auto -mt-24 w-full max-w-6xl px-5 pb-20">
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {cards.map(({ to, icon: Icon, title, text }) => (
+            <li key={to}>
+              <Link to={to} className="group flex h-full flex-col rounded-lg border-t-4 border-lavender bg-card p-6 shadow-lg transition-transform hover:-translate-y-1">
+                <span className="flex size-12 items-center justify-center rounded-full bg-secondary text-primary"><Icon className="size-6" aria-hidden /></span>
+                <h2 className="mt-5 text-4xl text-primary">{title}</h2>
+                <p className="mt-2 text-muted-foreground">{text}</p>
+                <span className="mt-auto flex items-center gap-1 pt-6 text-sm font-semibold text-primary group-hover:underline">Acessar <ArrowRight className="size-4" /></span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );

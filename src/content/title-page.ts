@@ -8,5 +8,5 @@ export function getTitlePage(section: Section) {
   const displayTitle = title.toLocaleLowerCase("pt-BR").split(" ").map((word, i) =>
     i > 0 && ["e", "da", "de", "do", "das", "dos", "com", "em"].includes(word) ? word : word.charAt(0).toLocaleUpperCase("pt-BR") + word.slice(1)
   ).join(" ");
-  return { title: displayTitle, subtitle, identification, author, year, place, coverUrl: cover, coverWidth: 1024, coverHeight: 1536 };
+  return { title: displayTitle, subtitle, identification, author, year, place, coverUrl: cover, coverWidth: 910, coverHeight: 1287 };
 }
