@@ -147,12 +147,12 @@
 .title-page-navigation a:hover { border-color: var(--editorial-gold); }
 .title-page-navigation a span:first-child { color: var(--editorial-muted); }
 .title-page-navigation a span:last-child { color: inherit; }
-@container (min-width: 900px) { .title-page h1 { font-size: 48px; } }
+@container (min-width: 900px) { .title-page h1 { font-size: 64px; } }
 @container (max-width: 590px) {
   .title-page-composition { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 0; }
-  .title-page h1 { font-size: 36px; max-width: 480px; }
+  .title-page h1 { font-size: 46px; max-width: 480px; }
   .title-page-stage { padding: 28px 20px 24px; }
   .title-page-book { max-width: 280px; }
   .title-page-credits { margin-top: 28px; }
 }
-@media (max-width: 639px) { .title-page { padding: 36px 24px 24px; } .title-page h1 { font-size: 34px; } }
+@media (max-width: 639px) { .title-page { padding: 36px 24px 24px; } .title-page h1 { font-size: 44px; } }
