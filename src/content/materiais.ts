@@ -14,7 +14,7 @@ export type Material = {
   external?: boolean;
 };
 
-const datas = ["2026-11-13", "2026-11-14", "2026-11-27", "2026-11-28"];
+const datas = ["2026-11-14", "2026-11-25", "2026-11-27", "2026-11-28"];
 
 export const materiais: Material[] = [
   { id: "plano-de-ensino", title: "Plano de Ensino da disciplina (PDF)", description: "Ementa, conteúdo programático e bibliografia.", category: "Plano de ensino", related: "Todas as aulas", linkKey: "plano-ensino-pdf", date: "2026-11-03" },
