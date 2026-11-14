@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Store uploaded lesson media as Lovable Assets pointers and resolve their URLs through the central content links map so lesson pages and the library share the same files.
