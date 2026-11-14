@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getLink } from "@/content/links";
 import { filterMateriais, materiais } from "@/content/materiais";
-import { aulas } from "@/content/aulas";
+import { aulas, chapterLabel } from "@/content/aulas";
 
 describe("conteúdo do portal", () => {
   it("material sem link fica em preparação", () => {
@@ -23,9 +23,9 @@ describe("conteúdo do portal", () => {
   it("cada aula tem o tema e os 5 conteúdos do cronograma", () => {
     expect(aulas.map((a) => a.title)).toEqual([
       "Aula 1 — Fundamentos do gerenciamento de projetos de teste",
-      "Aula 2 — Planejamento e estruturação de projetos de teste",
-      "Aula 3 — Execução, monitoramento e controle de projetos de teste",
-      "Aula 4 — Governança, DevOps e melhoria contínua",
+      "Aula 2 — Planejamento, estimativas, cronogramas e recursos",
+      "Aula 3 — Riscos, métricas e indicadores",
+      "Aula 4 — Configuração, mudanças, execução e melhoria contínua",
     ]);
     expect(aulas.map((a) => a.topics.length)).toEqual([5, 5, 5, 5]);
     expect(aulas[0]?.topics[0]).toBe("Abertura e contextualização da disciplina");
@@ -33,7 +33,14 @@ describe("conteúdo do portal", () => {
     expect(aulas[2]?.topics[2]).toBe("Indicadores e métricas de desempenho");
     expect(aulas[3]?.topics[4]).toBe("Melhoria contínua e lições aprendidas");
   });
-  it("só vincula capítulo do e-book quando ele existe", () => {
-    expect(aulas.map((a) => a.chapter)).toEqual([1, 2, null, null]);
+  it("vincula cada aula aos capítulos do e-book do cronograma", () => {
+    expect(aulas.map((a) => a.chapters)).toEqual([[1], [2, 3], [4], [5, 6]]);
+  });
+  it("mostra como em preparação o capítulo ainda não publicado no e-book", () => {
+    expect(chapterLabel([1])).toBe("Capítulo 1 do e-book");
+    expect(chapterLabel([2, 3])).toBe("Capítulos 2 e 3 do e-book (3 em preparação)");
+    expect(chapterLabel([4])).toBe("Capítulo 4 do e-book (em preparação)");
+    expect(chapterLabel([5, 6])).toBe("Capítulos 5 e 6 do e-book (em preparação)");
+    expect(chapterLabel([])).toBe("Capítulo do e-book em preparação");
   });
 });
