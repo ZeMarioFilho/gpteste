@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Store uploaded lesson media as Lovable Assets pointers and resolve their URLs through the central content links map so lesson pages and the library share the same files.
+- Store uploaded teaching-plan PDFs as Lovable Assets pointers in the central content links map so downloads use the same asset-resolution flow as lesson materials.

@@ -2,8 +2,12 @@ import { describe, expect, it } from "vitest";
 import { getLink } from "@/content/links";
 import { filterMateriais, materiais } from "@/content/materiais";
 import { aulas, chapterLabel } from "@/content/aulas";
+import { planoDeEnsino } from "@/content/plano-de-ensino";
 
 describe("conteúdo do portal", () => {
+  it("a disciplina tem carga horária de 20h conforme confirmado pelo professor", () => {
+    expect(planoDeEnsino.cargaHoraria).toBe("20 h");
+  });
   it("material sem link fica em preparação", () => {
     expect(getLink("ebook-pdf")).toBeNull();
     expect(getLink("aula-2-slides")).toBeNull();
