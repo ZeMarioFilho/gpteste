@@ -11,7 +11,8 @@ export type Aula = {
   caseStudies: AulaResource[];
   extras: AulaResource[];
   isSample: boolean;
-  chapter: number;
+  /** Número do capítulo do e-book correspondente, ou null quando ainda não foi publicado. */
+  chapter: number | null;
   weekday: string | null;
   date: string | null;
   time: string | null;
@@ -28,23 +29,91 @@ const materiaisPadrao = (n: number): AulaResource[] => {
   ];
 };
 
-export const aulas: Aula[] = ([
-  [1, "Sexta", "13/11", "19h às 22h"],
-  [2, "Sábado", "14/11", "08h às 12h30"],
-  [3, "Sexta", "27/11", "19h às 22h"],
-  [4, "Sábado", "28/11", "08h às 12h30"],
-] as const).map(([n, weekday, date, time]): Aula => ({
+type Encontro = {
+  n: number;
+  weekday: string;
+  date: string;
+  time: string;
+  theme: string;
+  chapter: number | null;
+  topics: string[];
+};
+
+const encontros: Encontro[] = [
+  {
+    n: 1,
+    weekday: "Sábado",
+    date: "14/11",
+    time: "08h às 12h30",
+    theme: "Fundamentos do gerenciamento de projetos de teste",
+    chapter: 1,
+    topics: [
+      "Abertura e contextualização da disciplina",
+      "Projetos de teste e particularidades do gerenciamento",
+      "Ciclo de vida e modelos de organização de projetos de teste",
+      "Papéis, responsabilidades e organização das equipes",
+      "Integração entre desenvolvimento, QA e gerenciamento de projetos",
+    ],
+  },
+  {
+    n: 2,
+    weekday: "Quarta-feira",
+    date: "25/11",
+    time: "19h às 22h",
+    theme: "Planejamento e estruturação de projetos de teste",
+    chapter: 2,
+    topics: [
+      "Definição de objetivos, escopo e entregáveis",
+      "EAP/WBS e estruturação do trabalho",
+      "Estimativas de esforço, duração e custos",
+      "Cronograma, dependências e recursos",
+      "Gestão de riscos e priorização baseada em riscos",
+    ],
+  },
+  {
+    n: 3,
+    weekday: "Sexta-feira",
+    date: "27/11",
+    time: "19h às 22h",
+    theme: "Execução, monitoramento e controle de projetos de teste",
+    chapter: null,
+    topics: [
+      "Organização e acompanhamento da execução",
+      "Gestão de defeitos, impedimentos e mudanças",
+      "Indicadores e métricas de desempenho",
+      "Monitoramento de cronograma, esforço e qualidade",
+      "Relatórios gerenciais, comunicação e tomada de decisão",
+    ],
+  },
+  {
+    n: 4,
+    weekday: "Sábado",
+    date: "28/11",
+    time: "08h às 12h30",
+    theme: "Governança, DevOps e melhoria contínua",
+    chapter: null,
+    topics: [
+      "Gerenciamento de testes em ambientes ágeis",
+      "Integração com DevOps e CI/CD",
+      "Gestão de iniciativas de automação de testes",
+      "Governança e maturidade dos processos de teste",
+      "Melhoria contínua e lições aprendidas",
+    ],
+  },
+];
+
+export const aulas: Aula[] = encontros.map(({ n, weekday, date, time, theme, chapter, topics }): Aula => ({
   slug: `aula-${n}`,
   number: n,
-  title: `Aula ${n} — título a definir`,
-  description: "Descrição da aula em preparação.",
-  topics: [],
+  title: `Aula ${n} — ${theme}`,
+  description: `${theme}: ${topics.join("; ").toLowerCase()}.`,
+  topics,
   slidesKey: `aula-${n}-slides`,
   materials: materiaisPadrao(n),
   caseStudies: [],
   extras: [],
-  isSample: true,
-  chapter: n,
+  isSample: false,
+  chapter,
   weekday,
   date,
   time,

@@ -23,7 +23,7 @@ function AulaCard({ aula: a }: { aula: Aula }) {
         </span>
       </div>
       <h3 className={cn("mt-4 text-xl leading-snug", ready && "group-hover:text-primary")}>{a.title}</h3>
-      <p className="mt-1 text-sm text-muted-foreground">Capítulo {a.chapter} do e-book</p>
+      <p className="mt-1 text-sm text-muted-foreground">{a.chapter !== null ? `Capítulo ${a.chapter} do e-book` : "Capítulo do e-book em preparação"}</p>
       <dl className="mt-5 grid grid-cols-2 gap-3 rounded-sm bg-muted p-3 text-sm">
         <div>
           <dt className="font-display text-[10px] uppercase tracking-wider text-muted-foreground">Data</dt>
