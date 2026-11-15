@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, X, ListChecks } from "lucide-react";
 import { useState } from "react";
+import { contato } from "@/content/contato";
 
 const nav = [
   { to: "/", label: "Início", exact: true },
@@ -8,6 +9,7 @@ const nav = [
   { to: "/aulas", label: "Aulas" },
   { to: "/materiais", label: "Materiais" },
   { to: "/plano-de-ensino", label: "Plano de Ensino" },
+  { to: "/contato", label: "Contato" },
 ] as const;
 
 export function SiteHeader() {
@@ -64,6 +66,11 @@ export function SiteFooter() {
             <Link to="/ebook" className="hover:text-navy-foreground">E-book</Link>
             <Link to="/materiais" className="hover:text-navy-foreground">Materiais</Link>
             <Link to="/plano-de-ensino" className="hover:text-navy-foreground">Plano de Ensino</Link>
+            <Link to="/contato" className="hover:text-navy-foreground">Contato</Link>
+          </p>
+          <p className="mt-2 flex flex-wrap gap-4 md:justify-end">
+            <a href={contato.emailHref} className="hover:text-navy-foreground">{contato.email}</a>
+            <a href={contato.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-navy-foreground">WhatsApp {contato.telefone}</a>
           </p>
         </div>
       </div>

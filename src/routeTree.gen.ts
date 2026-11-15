@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as EbookRouteImport } from './routes/ebook'
 import { Route as MateriaisRouteImport } from './routes/materiais'
 import { Route as PlanoDeEnsinoRouteImport } from './routes/plano-de-ensino'
@@ -24,6 +25,11 @@ import { Route as EbookCapituloSecaoRouteImport } from './routes/ebook.$capitulo
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContatoRoute = ContatoRouteImport.update({
+  id: '/contato',
+  path: '/contato',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EbookRoute = EbookRouteImport.update({
@@ -79,6 +85,7 @@ const EbookCapituloSecaoRoute = EbookCapituloSecaoRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/contato': typeof ContatoRoute
   '/ebook': typeof EbookRouteWithChildren
   '/materiais': typeof MateriaisRoute
   '/plano-de-ensino': typeof PlanoDeEnsinoRoute
@@ -92,6 +99,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/contato': typeof ContatoRoute
   '/materiais': typeof MateriaisRoute
   '/plano-de-ensino': typeof PlanoDeEnsinoRoute
   '/referencias': typeof ReferenciasRoute
@@ -105,6 +113,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/contato': typeof ContatoRoute
   '/ebook': typeof EbookRouteWithChildren
   '/materiais': typeof MateriaisRoute
   '/plano-de-ensino': typeof PlanoDeEnsinoRoute
@@ -120,6 +129,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/contato'
     | '/ebook'
     | '/materiais'
     | '/plano-de-ensino'
@@ -133,6 +143,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/contato'
     | '/materiais'
     | '/plano-de-ensino'
     | '/referencias'
@@ -145,6 +156,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/contato'
     | '/ebook'
     | '/materiais'
     | '/plano-de-ensino'
@@ -159,6 +171,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ContatoRoute: typeof ContatoRoute
   EbookRoute: typeof EbookRouteWithChildren
   MateriaisRoute: typeof MateriaisRoute
   PlanoDeEnsinoRoute: typeof PlanoDeEnsinoRoute
@@ -174,6 +187,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contato': {
+      id: '/contato'
+      path: '/contato'
+      fullPath: '/contato'
+      preLoaderRoute: typeof ContatoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ebook': {
@@ -267,6 +287,7 @@ const EbookRouteWithChildren = EbookRoute._addFileChildren(EbookRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ContatoRoute: ContatoRoute,
   EbookRoute: EbookRouteWithChildren,
   MateriaisRoute: MateriaisRoute,
   PlanoDeEnsinoRoute: PlanoDeEnsinoRoute,
