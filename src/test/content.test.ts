@@ -51,3 +51,11 @@ describe("conteúdo do portal", () => {
     expect(chapterLabel([])).toBe("Capítulo do e-book em preparação");
   });
 });
+
+import { contato } from "@/content/contato";
+describe("contato do professor", () => {
+  it("usa o e-mail e o WhatsApp informados", () => {
+    expect(contato.email).toBe("zemariofilho@gmail.com");
+    expect(contato.whatsappHref).toBe("https://wa.me/5581984584308");
+  });
+});
