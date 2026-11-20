@@ -1,6 +1,6 @@
 ---
 slug: encerramento
-number: 3
+number: 4
 title: "Encerramento"
 kind: front
 sample: true
