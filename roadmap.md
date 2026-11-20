@@ -1,0 +1,2 @@
+- [x] Replicar as revisões dos PDFs nos capítulos 1 e 2, preservando a leitura e os endereços existentes.
+- [x] Conferir conteúdo, navegação e apresentação dos dois capítulos.

@@ -147,7 +147,7 @@ Um equívoco comum nas organizações é atribuir toda a responsabilidade pela q
 
 Na realidade, a qualidade depende de decisões tomadas durante todo o ciclo de vida do software. Analistas de negócio contribuem para a clareza dos requisitos. Desenvolvedores devem considerar padrões de implementação e boas práticas. Arquitetos precisam avaliar aspectos estruturais e tecnológicos. Profissionais de teste identificam riscos e verificam o comportamento do produto. Gestores precisam assegurar condições adequadas para que essas atividades sejam realizadas.
 
-O profissional de teste possui uma responsabilidade importante na avaliação da qualidade, mas não é o único responsável por construir-la.
+O profissional de teste possui uma responsabilidade importante na avaliação da qualidade, mas não é o único responsável por construí-la.
 
 Uma equipe de desenvolvimento que trabalha de maneira integrada com QA tende a identificar problemas mais cedo, compartilhar informações e reduzir retrabalho.
 
@@ -274,7 +274,7 @@ Um mesmo ambiente organizacional pode, portanto, combinar projetos e operações
 
 Todo projeto precisa de uma estrutura que permita organizar o trabalho desde sua concepção até a entrega dos resultados.
 
-Essa estrutura é conhecida como ciclo de vida do projeto. No contexto de testes de software, o ciclo de vida ajuda a organizar as atividades gerenciais e técnicas, estabelecer pontos de controle e acompanhar a evolução da iniciativa. Uma maneira didática de compreender esse ciclo é divid-lo em quatro grandes fases:
+Essa estrutura é conhecida como ciclo de vida do projeto. No contexto de testes de software, o ciclo de vida ajuda a organizar as atividades gerenciais e técnicas, estabelecer pontos de controle e acompanhar a evolução da iniciativa. Uma maneira didática de compreender esse ciclo é dividi-lo em quatro grandes fases:
 
 ### 1.6.1. Iniciação
 
@@ -338,7 +338,7 @@ O encerramento representa a conclusão formal do projeto ou de uma etapa de test
 Entre as atividades de encerramento, podemos destacar:
 
 - Avaliação dos resultados alcançados.
-- consolidação dos relatórios de teste.
+- Consolidação dos relatórios de teste.
 - Registro das pendências e riscos residuais.
 - Comunicação dos resultados aos stakeholders.
 - Organização e arquivamento dos artefatos.
@@ -586,7 +586,7 @@ Consequentemente, o gerenciamento de projetos de teste também precisa evoluir. 
 
 ### 1.10.1. Complexidade tecnológica
 
-Aplicações modernas podem envolver microserviços, APIs, serviços em nuvem, dispositivos móveis, bancos de dados distribuídos e sistemas de terceiros. Essa diversidade aumenta as dependências e exige planejamento cuidadoso das atividades de teste.
+Aplicações modernas podem envolver microsserviços, APIs, serviços em nuvem, dispositivos móveis, bancos de dados distribuídos e sistemas de terceiros. Essa diversidade aumenta as dependências e exige planejamento cuidadoso das atividades de teste.
 
 O gerente precisa considerar não apenas a funcionalidade individual, mas também as interações entre componentes.
 
@@ -632,27 +632,6 @@ Do ponto de vista gerencial, a incorporação de IA precisa ser tratada como uma
 Em setores como financeiro, saúde e administração pública, pode existir uma necessidade elevada de demonstrar como os requisitos foram validados, quais testes foram executados, quais problemas foram identificados e quem aprovou determinada versão.
 
 A gestão precisa assegurar que as evidências estejam organizadas e disponíveis para consulta. Isso reforça a importância de processos de configuração, controle de mudanças, documentação e rastreabilidade.
-
-## 1.11. Síntese do capítulo
-
-O gerenciamento de projetos de teste é uma atividade fundamental para garantir que as iniciativas de avaliação da qualidade de software sejam conduzidas de maneira organizada, planejada e alinhada aos objetivos da organização.
-
-Ao longo deste capítulo, compreendemos que:
-
-- Projetos são empreendimentos temporários que buscam produzir resultados específicos.
-- Projetos de software possuem características que aumentam a complexidade do gerenciamento.
-- Projetos de teste precisam de objetivos, escopo, recursos, prazos, responsabilidades e critérios de conclusão.
-- O plano de teste é um artefato de planejamento e não substitui o gerenciamento do projeto.
-- Atividades contínuas de QA possuem características diferentes das iniciativas organizadas como projetos.
-- O ciclo de vida do projeto permite organizar o trabalho desde a iniciação até o encerramento.
-- As equipes de teste podem ser organizadas em estruturas centralizadas, integradas ou híbridas.
-- O gerenciamento depende da colaboração entre diferentes profissionais e stakeholders.
-- A qualidade precisa ser considerada durante todo o ciclo de vida do software.
-- Novas tecnologias e modelos de desenvolvimento ampliam os desafios da gestão de testes.
-
-A principal mensagem deste capítulo é que a qualidade de software não depende apenas da capacidade técnica de identificar defeitos, mas também da capacidade organizacional de planejar, coordenar e acompanhar as atividades que permitem avaliar o produto.
-
-Um projeto de teste bem gerenciado não garante que todos os defeitos serão encontrados. Entretanto, aumenta a capacidade da organização de identificar riscos, utilizar adequadamente seus recursos e tomar decisões fundamentadas sobre a qualidade do software.
 
 ## 1.11. Estudo de caso: Projeto Alfa — Gerenciamento de testes em um novo ERP
 
@@ -739,3 +718,24 @@ O caso demonstra que o gerenciamento de um projeto de teste envolve diferentes d
 É necessário compreender o contexto, organizar pessoas, estabelecer prioridades, administrar recursos, identificar riscos e acompanhar resultados.
 
 Nos próximos capítulos, aprofundaremos essas dimensões, utilizando o Projeto Alfa para demonstrar a construção de um planejamento, a elaboração de estimativas, a definição de indicadores e o gerenciamento de riscos.
+
+## 1.12. Síntese do capítulo
+
+O gerenciamento de projetos de teste é uma atividade fundamental para garantir que as iniciativas de avaliação da qualidade de software sejam conduzidas de maneira organizada, planejada e alinhada aos objetivos da organização.
+
+Ao longo deste capítulo, compreendemos que:
+
+- Projetos são empreendimentos temporários que buscam produzir resultados específicos.
+- Projetos de software possuem características que aumentam a complexidade do gerenciamento.
+- Projetos de teste precisam de objetivos, escopo, recursos, prazos, responsabilidades e critérios de conclusão.
+- O plano de teste é um artefato de planejamento e não substitui o gerenciamento do projeto.
+- Atividades contínuas de QA possuem características diferentes das iniciativas organizadas como projetos.
+- O ciclo de vida do projeto permite organizar o trabalho desde a iniciação até o encerramento.
+- As equipes de teste podem ser organizadas em estruturas centralizadas, integradas ou híbridas.
+- O gerenciamento depende da colaboração entre diferentes profissionais e stakeholders.
+- A qualidade precisa ser considerada durante todo o ciclo de vida do software.
+- Novas tecnologias e modelos de desenvolvimento ampliam os desafios da gestão de testes.
+
+A principal mensagem deste capítulo é que a qualidade de software não depende apenas da capacidade técnica de identificar defeitos, mas também da capacidade organizacional de planejar, coordenar e acompanhar as atividades que permitem avaliar o produto.
+
+Um projeto de teste bem gerenciado não garante que todos os defeitos serão encontrados. Entretanto, aumenta a capacidade da organização de identificar riscos, utilizar adequadamente seus recursos e tomar decisões fundamentadas sobre a qualidade do software.

@@ -112,7 +112,7 @@ A mudança precisa ser analisada e incorporada de maneira controlada, consideran
 
 O planejamento do projeto de teste está relacionado a diferentes atividades gerenciais.
 
-<table><thead><tr><th>Dimensão</th><th>Contribuição para o planejamento</th></tr></thead><tbody><tr><td>Objetivos</td><td>Estabelecem os resultados que o projeto pretende alcançar.</td></tr><tr><td>Escopo</td><td>Delimita o trabalho que será realizado.</td></tr><tr><td>Requisitos</td><td>Orientam o que precisa ser verificado e quais condições devem ser atendidas.</td></tr><tr><td>Entregáveis</td><td>Identificam os resultados e produtos de trabalho esperados.</td></tr><tr><td>Atividades</td><td>Organizam o trabalho necessário para produzir os entregáveis.</td></tr><tr><td>Responsabilidades</td><td>Definem quem participa e quem responde pelas atividades.</td></tr><tr><td>Riscos</td><td>Peritem identificar incertezas que podem comprometer os resultados.</td></tr><tr><td>Recursos</td><td>Identificam as condições necessárias para realizar o trabalho.</td></tr></tbody></table>
+<table><thead><tr><th>Dimensão</th><th>Contribuição para o planejamento</th></tr></thead><tbody><tr><td>Objetivos</td><td>Estabelecem os resultados que o projeto pretende alcançar.</td></tr><tr><td>Escopo</td><td>Delimita o trabalho que será realizado.</td></tr><tr><td>Requisitos</td><td>Orientam o que precisa ser verificado e quais condições devem ser atendidas.</td></tr><tr><td>Entregáveis</td><td>Identificam os resultados e produtos de trabalho esperados.</td></tr><tr><td>Atividades</td><td>Organizam o trabalho necessário para produzir os entregáveis.</td></tr><tr><td>Responsabilidades</td><td>Definem quem participa e quem responde pelas atividades.</td></tr><tr><td>Riscos</td><td>Permitem identificar incertezas que podem comprometer os resultados.</td></tr><tr><td>Recursos</td><td>Identificam as condições necessárias para realizar o trabalho.</td></tr></tbody></table>
 
 Esses elementos estão relacionados e precisam ser considerados de maneira integrada. Uma alteração no escopo, por exemplo, pode exigir novas atividades, modificar os entregáveis, envolver outros profissionais e aumentar a exposição a determinados riscos. Portanto, planejar não significa simplesmente preencher documentos. Significa compreender e organizar as relações entre os elementos que determinam a realização do projeto.
 
@@ -135,7 +135,7 @@ A partir desse objetivo geral, podem ser definidos objetivos específicos:
 - Verificar a integração com instituições financeiras.
 - Identificar falhas que possam comprometer as operações.
 - Avaliar o comportamento do sistema diante de diferentes condições de utilização.
-- Produzir evidências que apoiam a decisão de disponibilização do módulo.
+- Produzir evidências que apoiem a decisão de disponibilização do módulo.
 
 Observe que os objetivos específicos tornam mais clara a finalidade das atividades de teste.
 
@@ -159,7 +159,7 @@ Compare os exemplos:
 
 A expressão “garantir a qualidade” merece atenção. Nenhum projeto de teste consegue assegurar que todos os defeitos serão encontrados ou que o software estará completamente livre de problemas.
 
-O que a equipe pode fazer é estabelecer uma abordagem adequada, executar as atividades planejadas, avaliar os resultados e fornecer informações que apoiam decisões sobre os riscos e a qualidade do produto.
+O que a equipe pode fazer é estabelecer uma abordagem adequada, executar as atividades planejadas, avaliar os resultados e fornecer informações que apoiem decisões sobre os riscos e a qualidade do produto.
 
 ### 2.3.4. Alinhamento dos objetivos com o negócio
 
@@ -178,7 +178,7 @@ Por isso, a definição dos objetivos precisa considerar:
 
 #### Aplicação ao Projeto Alfa
 
-O objetivo geral do projeto de teste será: _Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiam a decisão de liberação do sistema._
+O objetivo geral do projeto de teste será: _Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiem a decisão de liberação do sistema._
 
 Esse objetivo será utilizado como referência para definir o escopo e organizar o trabalho nas próximas seções.
 
@@ -211,7 +211,7 @@ Já o escopo do projeto de teste pode contemplar:
 - Avaliação das integrações financeiras.
 - Registro e acompanhamento dos defeitos.
 - Retestes e testes de regressão relacionados às correções.
-- consolidação dos resultados.
+- Consolidação dos resultados.
 
 Essa distinção evita confundir as funcionalidades que serão avaliadas com o trabalho necessário para avaliá-las.
 
@@ -732,10 +732,10 @@ O relacionamento mais frequente em projetos é o término para início.
 As dependências também podem ser classificadas conforme sua origem. Dependências internas são aquelas relacionadas a atividades e recursos sob responsabilidade do próprio projeto.
 
 Exemplo: a execução dos testes funcionais depende da conclusão da preparação dos dados.
-Dependências externas são aquelas relacionadas a fatores que não estão totalmente sob controle da equipe do projeto.
+_[Dependências externas são aquelas relacionadas a fatores que não estão totalmente sob controle da equipe do projeto.]_
 
 Exemplo: os testes de integração dependem da disponibilização de uma API por um fornecedor externo.
-Essa distinção é importante porque dependências externas podem exigir maior atenção gerencial, comunicação e acompanhamento.
+_[Essa distinção é importante porque dependências externas podem exigir maior atenção gerencial, comunicação e acompanhamento.]_
 
 ### 2.9.4. Representação das dependências
 
@@ -890,7 +890,7 @@ O primeiro passo é estabelecer o objetivo geral da iniciativa.
 
 #### Objetivo geral
 
-Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiam a decisão de liberação do sistema.
+Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiem a decisão de liberação do sistema.
 
 A partir desse objetivo, são definidos os seguintes objetivos específicos:
 
@@ -980,11 +980,11 @@ Com os objetivos, o escopo e os entregáveis identificados, a equipe começa a d
 - 1.5.1 — Registro e classificação
 - 1.5.2 — Acompanhamento das correções
 - 1.5.3 — Retestes
-- 1.5.4 — consolidação dos resultados
+- 1.5.4 — Consolidação dos resultados
 
 **1.6 — Encerramento**
 
-- 1.6.1 — consolidação das evidências
+- 1.6.1 — Consolidação das evidências
 - 1.6.2 — Relatório final
 - 1.6.3 — Registro de lições aprendidas
 - 1.6.4 — Comunicação do encerramento
@@ -1033,3 +1033,40 @@ Ainda será necessário estimar o esforço, identificar os recursos necessários
 O estudo de caso demonstra que um projeto de teste precisa ser estruturado antes de sua execução.
 
 A definição dos objetivos estabelece a finalidade da iniciativa. O escopo delimita o trabalho. Os requisitos, premissas, restrições e dependências ajudam a compreender as condições existentes. Os entregáveis demonstram quais resultados deverão ser produzidos. A EAP organiza o trabalho em componentes menores e mais gerenciáveis.
+
+
+Esses elementos formam a base para as próximas decisões de gerenciamento.
+
+Um projeto bem estruturado não elimina os desafios, mas permite que a equipe compreenda melhor o trabalho, identifique lacunas e tenha uma referência para organizar as atividades.
+
+## 2.12. Síntese do capítulo
+
+O planejamento e a estruturação são etapas fundamentais para transformar uma necessidade de avaliação da qualidade em um projeto de teste organizado.
+
+Ao longo deste capítulo, compreendemos que planejar não significa apenas elaborar documentos ou listar atividades. Significa estabelecer uma visão clara do trabalho necessário, dos resultados esperados e das condições que precisam ser consideradas para alcançar os objetivos.
+
+Estudamos que:
+
+- O planejamento permite organizar o trabalho e alinhar as expectativas dos envolvidos.
+- Os objetivos estabelecem os resultados que o projeto de teste pretende alcançar.
+- O escopo delimita quais produtos, funcionalidades, características e atividades serão contemplados.
+- O escopo do produto e o escopo do projeto representam conceitos diferentes.
+- A rastreabilidade permite relacionar requisitos, atividades de teste e evidências.
+- Requisitos, premissas, restrições e dependências influenciam a estruturação do projeto e precisam ser identificados.
+- Os entregáveis representam os resultados que deverão ser produzidos.
+- Os critérios de aceitação estabelecem as condições para considerar um entregável adequado.
+- Os critérios de conclusão dos testes ajudam a determinar quando as atividades podem ser encerradas.
+- A EAP decompõe hierarquicamente o escopo total do projeto em componentes menores e mais gerenciáveis.
+- O Dicionário da EAP complementa a estrutura com informações sobre os pacotes de trabalho.
+- A decomposição precisa alcançar um nível de detalhamento que permita compreender, atribuir e acompanhar o trabalho.
+- As dependências entre atividades precisam ser identificadas para apoiar a organização do projeto.
+- Em ambientes ágeis, o planejamento pode ser progressivo e adaptado aos ciclos de desenvolvimento.
+
+A principal mensagem deste capítulo é que não é possível gerenciar adequadamente um projeto de teste sem compreender e estruturar o trabalho que precisa ser realizado.
+
+A definição de objetivos, escopo e entregáveis estabelece uma referência para as decisões posteriores. A EAP permite organizar o trabalho e preparar o caminho para a definição das estimativas, dos recursos e do cronograma.
+
+No próximo capítulo, avançaremos nessa direção, estudando como dimensionar o esforço necessário, estimar a duração das atividades, identificar recursos e organizar o cronograma do projeto de teste.
+
+
+#
