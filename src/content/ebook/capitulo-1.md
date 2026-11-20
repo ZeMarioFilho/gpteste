@@ -7,9 +7,7 @@ sample: false
 
 # 1. Fundamentos do Gerenciamento de Projetos de Teste
 
-*Compreendendo a gestão, a organização e os desafios dos projetos de teste de software.*
-
-*Compreendendo a gestão, a organização e os desafios dos projetos de teste de software.*
+_Compreendendo a gestão, a organização e os desafios dos projetos de teste de software._
 
 ## 1.1. Introdução: por que gerenciar projetos de teste?
 
@@ -18,11 +16,12 @@ Imagine uma empresa de tecnologia que está desenvolvendo um novo sistema de ges
 Após meses de trabalho, o sistema está tecnicamente concluído e a organização se prepara para disponibilizá-lo aos seus clientes.
 
 Entretanto, durante a utilização inicial, começam a surgir problemas:
-* Operações financeiras apresentam resultados inconsistentes.
-* Algumas funcionalidades deixam de funcionar após atualizações.
-* O sistema apresenta lentidão em horários de maior utilização.
-* Determinadas integrações não funcionam corretamente.
-* Os usuários identificam falhas que deveriam ter sido detectadas antes da implantação.
+
+- Operações financeiras apresentam resultados inconsistentes.
+- Algumas funcionalidades deixam de funcionar após atualizações.
+- O sistema apresenta lentidão em horários de maior utilização.
+- Determinadas integrações não funcionam corretamente.
+- Os usuários identificam falhas que deveriam ter sido detectadas antes da implantação.
 
 A empresa investiu tempo, dinheiro e recursos humanos no desenvolvimento, mas não conseguiu assegurar que o produto estivesse suficientemente preparado para utilização em produção.
 
@@ -45,7 +44,7 @@ Isso significa que a qualidade não deve ser tratada apenas como uma etapa reali
 
 #### Reflexão inicial
 
-* *Um software pode ser entregue dentro do prazo e do orçamento, atendendo aos requisitos funcionais, mas apresentar problemas graves de qualidade. Quem deveria ter identificado esse risco? E como o gerenciamento de projetos poderia ter contribuído para evitar esse cenário?*
+- _Um software pode ser entregue dentro do prazo e do orçamento, atendendo aos requisitos funcionais, mas apresentar problemas graves de qualidade. Quem deveria ter identificado esse risco? E como o gerenciamento de projetos poderia ter contribuído para evitar esse cenário?_
 
 A pergunta não possui uma resposta restrita ao profissional responsável pelos testes. A qualidade é uma responsabilidade compartilhada, mas sua gestão exige organização, planejamento, acompanhamento e responsabilidades claramente definidas.
 
@@ -62,6 +61,7 @@ A característica temporária não significa necessariamente que o projeto tenha
 Da mesma forma, a característica de unicidade não significa que o resultado nunca tenha sido produzido anteriormente. Significa que existe um contexto, objetivo ou conjunto de condições que torna aquele empreendimento específico.
 
 Por exemplo:
+
 - Desenvolver um novo sistema de gestão é um projeto.
 - Implantar uma nova plataforma de testes automatizados é um projeto.
 - Migrar uma aplicação para uma nova infraestrutura tecnológica é um projeto.
@@ -154,11 +154,12 @@ Uma equipe de desenvolvimento que trabalha de maneira integrada com QA tende a i
 #### Exemplo prático: qualidade desde o início
 
 Uma equipe está desenvolvendo um módulo de pagamentos.
-* O analista de negócio identifica regras financeiras e critérios de aceitação.
-* O arquiteto define a integração com o sistema bancário.
-* O desenvolvedor implementa as funcionalidades e realiza testes unitários.
-* O profissional de QA analisa cenários, riscos e condições de teste.
-* O gerente coordena dependências, recursos, prazos e prioridades.
+
+- O analista de negócio identifica regras financeiras e critérios de aceitação.
+- O arquiteto define a integração com o sistema bancário.
+- O desenvolvedor implementa as funcionalidades e realiza testes unitários.
+- O profissional de QA analisa cenários, riscos e condições de teste.
+- O gerente coordena dependências, recursos, prazos e prioridades.
 
 A qualidade é construída por meio da contribuição de todos, enquanto as atividades de teste fornecem evidências importantes para avaliar se o produto atende às expectativas.
 
@@ -171,13 +172,14 @@ Seu objetivo é produzir evidências que permitam avaliar se o software atende a
 É importante observar que um projeto de teste não se resume à execução de casos de teste. Ele envolve um conjunto de atividades gerenciais e técnicas que precisam ser coordenadas para alcançar os resultados esperados.
 
 Entre suas principais características, podemos destacar:
-* **Objetivos definidos:** estabelecer o que precisa ser avaliado e quais resultados são esperados.
-* **Escopo delimitado:** identificar quais funcionalidades, componentes, integrações e características serão testados.
-* **Prazo e recursos:** determinar o tempo disponível, a equipe necessária, as ferramentas e a infraestrutura.
-* **Entregáveis:** estabelecer quais produtos de trabalho deverão ser produzidos, como planos de teste, registros de execução e relatórios.
-* **Riscos identificados:** reconhecer situações que podem comprometer a qualidade, o prazo ou a execução dos testes.
-* **Critérios de conclusão:** definir as condições necessárias para considerar as atividades de teste concluídas.
-* **Responsabilidades estabelecidas:** determinar quem planeja, executa, acompanha, aprova e comunica os resultados.
+
+- **Objetivos definidos:** estabelecer o que precisa ser avaliado e quais resultados são esperados.
+- **Escopo delimitado:** identificar quais funcionalidades, componentes, integrações e características serão testados.
+- **Prazo e recursos:** determinar o tempo disponível, a equipe necessária, as ferramentas e a infraestrutura.
+- **Entregáveis:** estabelecer quais produtos de trabalho deverão ser produzidos, como planos de teste, registros de execução e relatórios.
+- **Riscos identificados:** reconhecer situações que podem comprometer a qualidade, o prazo ou a execução dos testes.
+- **Critérios de conclusão:** definir as condições necessárias para considerar as atividades de teste concluídas.
+- **Responsabilidades estabelecidas:** determinar quem planeja, executa, acompanha, aprova e comunica os resultados.
 
 Observe que essas características são semelhantes às encontradas em outros projetos. A particularidade está na natureza do trabalho e nos resultados que se pretende alcançar.
 
@@ -232,11 +234,12 @@ Será necessário avaliar ferramentas, adquirir licenças, preparar ambientes, d
 Nesse caso, temos uma iniciativa com características claras de projeto.
 
 Outros exemplos incluem:
-* Implantação de uma nova estratégia corporativa de testes.
-* Realização de testes de homologação para um grande sistema.
-* Projeto de certificação de qualidade de uma aplicação.
-* Migração de uma plataforma de testes para infraestrutura em nuvem.
-* Estruturação de um laboratório de testes de software.
+
+- Implantação de uma nova estratégia corporativa de testes.
+- Realização de testes de homologação para um grande sistema.
+- Projeto de certificação de qualidade de uma aplicação.
+- Migração de uma plataforma de testes para infraestrutura em nuvem.
+- Estruturação de um laboratório de testes de software.
 
 ### 1.5.2. Quando o teste é uma atividade contínua?
 
@@ -258,9 +261,10 @@ Essa diferença não significa que atividades contínuas não precisem de gerenc
 
 #### Para refletir
 
-*Uma empresa executa testes automatizados diariamente em seu sistema de vendas. Entretanto, decide substituir a ferramenta utilizada por uma nova plataforma integrada ao pipeline de desenvolvimento.*
+_Uma empresa executa testes automatizados diariamente em seu sistema de vendas. Entretanto, decide substituir a ferramenta utilizada por uma nova plataforma integrada ao pipeline de desenvolvimento._
 
 Temos duas situações diferentes:
+
 - A execução diária dos testes representa uma atividade operacional contínua.
 - A substituição e implantação da nova plataforma representa um projeto.
 
@@ -277,6 +281,7 @@ Essa estrutura é conhecida como ciclo de vida do projeto. No contexto de testes
 A iniciação representa o momento em que a necessidade do projeto é reconhecida e sua finalidade começa a ser estruturada.
 
 Nessa fase, procura-se compreender:
+
 - Por que o projeto de teste é necessário?
 - Qual produto ou sistema será avaliado?
 - Quais problemas ou necessidades justificam a iniciativa?
@@ -293,13 +298,14 @@ Na iniciação, a organização identifica a necessidade de realizar uma avalia�
 O planejamento transforma a intenção do projeto em uma organização estruturada do trabalho. É nessa fase que são definidos os objetivos, o escopo, as atividades, os recursos, os prazos, os riscos e os critérios de acompanhamento.
 
 Entre as principais decisões estão:
-* Quais funcionalidades serão testadas?
-* Quais níveis e tipos de teste serão realizados?
-* Quais profissionais participarão?
-* Quais ferramentas e ambientes serão necessários?
-* Qual será a duração estimada das atividades?
-* Como serão tratados os riscos?
-* Quais critérios determinarão a conclusão dos testes?
+
+- Quais funcionalidades serão testadas?
+- Quais níveis e tipos de teste serão realizados?
+- Quais profissionais participarão?
+- Quais ferramentas e ambientes serão necessários?
+- Qual será a duração estimada das atividades?
+- Como serão tratados os riscos?
+- Quais critérios determinarão a conclusão dos testes?
 
 O planejamento também deve considerar dependências externas, como disponibilidade de ambientes, integração com outros sistemas e participação de usuários responsáveis pela homologação.
 
@@ -312,13 +318,14 @@ Na execução, as atividades planejadas começam a ser realizadas. Os profission
 É necessário acompanhar continuamente o progresso e verificar se os resultados estão de acordo com o planejamento.
 
 O monitoramento e controle permitem identificar:
-* Atividades atrasadas.
-* Defeitos críticos.
-* Problemas de infraestrutura.
-* Insuficiência de recursos.
-* Mudanças no escopo.
-* Riscos que se materializaram.
-* Necessidade de replanejamento.
+
+- Atividades atrasadas.
+- Defeitos críticos.
+- Problemas de infraestrutura.
+- Insuficiência de recursos.
+- Mudanças no escopo.
+- Riscos que se materializaram.
+- Necessidade de replanejamento.
 
 Considere que o planejamento previa concluir os testes de integração em cinco dias, mas a equipe não conseguiu executar as atividades porque um sistema externo permaneceu indisponível.
 
@@ -329,13 +336,14 @@ O gerente precisa avaliar o impacto, comunicar os envolvidos, identificar altern
 O encerramento representa a conclusão formal do projeto ou de uma etapa de teste. Não significa apenas interromper a execução dos testes. É necessário verificar se os objetivos foram alcançados, se os entregáveis foram produzidos e se as informações relevantes foram registradas.
 
 Entre as atividades de encerramento, podemos destacar:
-* Avaliação dos resultados alcançados.
-* consolidação dos relatórios de teste.
-* Registro das pendências e riscos residuais.
-* Comunicação dos resultados aos stakeholders.
-* Organização e arquivamento dos artefatos.
-* Registro das lições aprendidas.
-* Identificação de oportunidades de melhoria.
+
+- Avaliação dos resultados alcançados.
+- consolidação dos relatórios de teste.
+- Registro das pendências e riscos residuais.
+- Comunicação dos resultados aos stakeholders.
+- Organização e arquivamento dos artefatos.
+- Registro das lições aprendidas.
+- Identificação de oportunidades de melhoria.
 
 Um ponto importante: encerrar as atividades de teste não significa necessariamente declarar que o software está livre de defeitos. A decisão de liberar ou não um produto precisa considerar os critérios definidos, os resultados obtidos, os riscos conhecidos e as responsabilidades de aprovação. O encerramento do projeto de teste fornece informações para que os responsáveis tomem decisões conscientes.
 
@@ -360,6 +368,7 @@ Podemos identificar três modelos bastante comuns.
 Nesse modelo, os profissionais de teste estão concentrados em uma área ou departamento específico. A equipe atende diferentes projetos e unidades de negócio, estabelecendo padrões, processos e práticas comuns.
 
 Características:
+
 - Padronização dos processos de teste.
 - Centralização de ferramentas e práticas.
 - Compartilhamento de especialistas.
@@ -373,6 +382,7 @@ Exemplo: uma empresa possui uma área corporativa de QA que atende projetos de d
 Nesse modelo, os profissionais de teste trabalham diretamente com a equipe responsável pelo desenvolvimento de determinado produto ou sistema. A proximidade favorece a comunicação e permite que as atividades de qualidade sejam consideradas desde as etapas iniciais.
 
 Características:
+
 - Maior proximidade entre desenvolvimento e testes.
 - Comunicação mais rápida.
 - Participação antecipada nas discussões sobre requisitos.
@@ -386,6 +396,7 @@ Exemplo: uma equipe responsável por desenvolver um aplicativo bancário possui 
 O modelo híbrido combina características das estruturas centralizadas e integradas. A organização mantém uma estrutura de governança ou excelência em qualidade, responsável por estabelecer diretrizes, padrões e indicadores, enquanto os profissionais atuam próximos das equipes de desenvolvimento.
 
 Características:
+
 - Padronização organizacional.
 - Proximidade entre QA e desenvolvimento.
 - Compartilhamento de conhecimentos.
@@ -415,6 +426,7 @@ Também é necessário destacar que os papéis não são necessariamente cargos 
 O gerente de projetos é responsável por coordenar o empreendimento de forma integrada. Sua atuação envolve planejamento, organização, acompanhamento e controle dos diferentes aspectos do projeto.
 
 No contexto de teste de software, pode ser responsável por:
+
 - Coordenar o planejamento geral do projeto.
 - Acompanhar cronograma, orçamento e recursos.
 - Gerenciar dependências entre equipes.
@@ -430,15 +442,16 @@ O gerente de projetos não precisa ser o especialista técnico responsável por 
 O gerente de testes possui foco específico na gestão das atividades de teste. Sua responsabilidade está relacionada à definição da abordagem de teste, organização da equipe, planejamento das atividades, acompanhamento dos resultados e avaliação da qualidade do processo.
 
 Entre suas atribuições estão:
-* Definir ou coordenar a estratégia de teste.
-* Planejar as atividades de teste.
-* Estimar esforço e recursos necessários.
-* Acompanhar o progresso dos testes.
-* Avaliar riscos relacionados ao produto.
-* Monitorar métricas e indicadores.
-* Coordenar a gestão de defeitos.
-* Comunicar resultados e limitações.
-* Apoiar decisões sobre a conclusão das atividades de teste.
+
+- Definir ou coordenar a estratégia de teste.
+- Planejar as atividades de teste.
+- Estimar esforço e recursos necessários.
+- Acompanhar o progresso dos testes.
+- Avaliar riscos relacionados ao produto.
+- Monitorar métricas e indicadores.
+- Coordenar a gestão de defeitos.
+- Comunicar resultados e limitações.
+- Apoiar decisões sobre a conclusão das atividades de teste.
 
 O ISTQB reconhece a gestão de testes como uma competência própria, envolvendo planejamento, monitoramento, controle, conclusão, gestão da equipe e relacionamento com stakeholders.
 
@@ -447,13 +460,14 @@ O ISTQB reconhece a gestão de testes como uma competência própria, envolvendo
 O QA Lead atua na coordenação das atividades de qualidade no nível operacional ou de uma equipe. Dependendo da organização, pode assumir responsabilidades semelhantes às de um gerente de testes, especialmente em equipes menores.
 
 Entre suas atividades, destacam-se:
-* Distribuição e acompanhamento das atividades.
-* Orientação técnica dos profissionais.
-* Organização das rotinas de qualidade.
-* Apoio à definição de critérios e padrões.
-* Identificação de impedimentos.
-* Acompanhamento da execução.
-* Comunicação com desenvolvimento e produto.
+
+- Distribuição e acompanhamento das atividades.
+- Orientação técnica dos profissionais.
+- Organização das rotinas de qualidade.
+- Apoio à definição de critérios e padrões.
+- Identificação de impedimentos.
+- Acompanhamento da execução.
+- Comunicação com desenvolvimento e produto.
 
 Enquanto o gerente de testes pode ter uma atuação mais abrangente e estratégica, o QA Lead frequentemente possui maior proximidade com a execução cotidiana. Essa distinção, entretanto, não é universal e depende da estrutura organizacional.
 
@@ -462,14 +476,15 @@ Enquanto o gerente de testes pode ter uma atuação mais abrangente e estratégi
 O profissional de teste é responsável por atividades técnicas relacionadas à avaliação do software.
 
 Sua atuação pode incluir:
-* Análise de requisitos.
-* Identificação de condições de teste.
-* Elaboração de cenários e casos de teste.
-* Preparação de dados.
-* Execução de testes.
-* Registro de evidências.
-* Identificação e documentação de defeitos.
-* Retestes e testes de regressão.
+
+- Análise de requisitos.
+- Identificação de condições de teste.
+- Elaboração de cenários e casos de teste.
+- Preparação de dados.
+- Execução de testes.
+- Registro de evidências.
+- Identificação e documentação de defeitos.
+- Retestes e testes de regressão.
 
 Dependendo de sua especialização, pode atuar com testes funcionais, unitários, integração, API, performance, segurança, automação ou outras modalidades.
 
@@ -478,12 +493,13 @@ Dependendo de sua especialização, pode atuar com testes funcionais, unitários
 O desenvolvedor também possui participação importante no processo de qualidade.
 
 Entre suas responsabilidades estão:
-* Implementar funcionalidades.
-* Realizar testes unitários.
-* Corrigir defeitos.
-* Apoiar a análise de problemas identificados.
-* Colaborar na preparação de ambientes e integrações.
-* Contribuir para a prevenção de falhas.
+
+- Implementar funcionalidades.
+- Realizar testes unitários.
+- Corrigir defeitos.
+- Apoiar a análise de problemas identificados.
+- Colaborar na preparação de ambientes e integrações.
+- Contribuir para a prevenção de falhas.
 
 A relação entre desenvolvimento e testes precisa ser colaborativa. O objetivo não é criar uma disputa entre quem desenvolve e quem testa, mas estabelecer condições para produzir software confiável.
 
@@ -492,11 +508,12 @@ A relação entre desenvolvimento e testes precisa ser colaborativa. O objetivo 
 Em ambientes ágeis, o Product Owner possui papel importante na definição e priorização das necessidades do produto.
 
 Sua contribuição para o gerenciamento dos testes pode envolver:
-* Esclarecimento de requisitos.
-* Definição de prioridades.
-* Participação na validação de critérios de aceitação.
-* Apoio à avaliação dos resultados.
-* Alinhamento das entregas com as necessidades do negócio.
+
+- Esclarecimento de requisitos.
+- Definição de prioridades.
+- Participação na validação de critérios de aceitação.
+- Apoio à avaliação dos resultados.
+- Alinhamento das entregas com as necessidades do negócio.
 
 Além dele, existem outros stakeholders relevantes, como gestores de negócio, usuários, clientes, responsáveis pela infraestrutura, equipes de segurança e fornecedores.
 
@@ -549,14 +566,15 @@ Em ambientes DevOps, a automação e a integração contínua permitem incorpora
 Integrar desenvolvimento e testes exige mais do que boa vontade dos profissionais. É necessário estabelecer mecanismos de coordenação.
 
 Entre eles, podemos destacar:
-* Planejamento conjunto das atividades.
-* Definição compartilhada de critérios de aceitação.
-* Disponibilidade antecipada de ambientes.
-* Comunicação sobre mudanças nos requisitos.
-* Integração das ferramentas de desenvolvimento e teste.
-* Acompanhamento dos defeitos.
-* Monitoramento dos indicadores de qualidade.
-* Definição de critérios para liberação de versões.
+
+- Planejamento conjunto das atividades.
+- Definição compartilhada de critérios de aceitação.
+- Disponibilidade antecipada de ambientes.
+- Comunicação sobre mudanças nos requisitos.
+- Integração das ferramentas de desenvolvimento e teste.
+- Acompanhamento dos defeitos.
+- Monitoramento dos indicadores de qualidade.
+- Definição de critérios para liberação de versões.
 
 A ISO/IEC/IEEE 29119 apresenta uma referência importante para essa integração, pois contempla processos de teste aplicáveis a diferentes modelos de ciclo de vida, abrangendo aspectos organizacionais, gerenciais e de execução.
 
@@ -597,12 +615,13 @@ Essa configuração exige processos de comunicação bem definidos, transparênc
 A inteligência artificial vem ampliando as possibilidades de apoio às atividades de qualidade de software.
 
 Algumas aplicações incluem:
-* Geração de casos de teste.
-* Análise de requisitos.
-* Identificação de padrões em defeitos.
-* Apoio à manutenção de testes automatizados.
-* Priorização de testes de regressão.
-* Análise de resultados e identificação de anomalias.
+
+- Geração de casos de teste.
+- Análise de requisitos.
+- Identificação de padrões em defeitos.
+- Apoio à manutenção de testes automatizados.
+- Priorização de testes de regressão.
+- Análise de resultados e identificação de anomalias.
 
 Entretanto, a utilização dessas tecnologias também exige avaliação de confiabilidade, segurança, privacidade, custos e supervisão humana.
 
@@ -619,16 +638,17 @@ A gestão precisa assegurar que as evidências estejam organizadas e disponívei
 O gerenciamento de projetos de teste é uma atividade fundamental para garantir que as iniciativas de avaliação da qualidade de software sejam conduzidas de maneira organizada, planejada e alinhada aos objetivos da organização.
 
 Ao longo deste capítulo, compreendemos que:
-* Projetos são empreendimentos temporários que buscam produzir resultados específicos.
-* Projetos de software possuem características que aumentam a complexidade do gerenciamento.
-* Projetos de teste precisam de objetivos, escopo, recursos, prazos, responsabilidades e critérios de conclusão.
-* O plano de teste é um artefato de planejamento e não substitui o gerenciamento do projeto.
-* Atividades contínuas de QA possuem características diferentes das iniciativas organizadas como projetos.
-* O ciclo de vida do projeto permite organizar o trabalho desde a iniciação até o encerramento.
-* As equipes de teste podem ser organizadas em estruturas centralizadas, integradas ou híbridas.
-* O gerenciamento depende da colaboração entre diferentes profissionais e stakeholders.
-* A qualidade precisa ser considerada durante todo o ciclo de vida do software.
-* Novas tecnologias e modelos de desenvolvimento ampliam os desafios da gestão de testes.
+
+- Projetos são empreendimentos temporários que buscam produzir resultados específicos.
+- Projetos de software possuem características que aumentam a complexidade do gerenciamento.
+- Projetos de teste precisam de objetivos, escopo, recursos, prazos, responsabilidades e critérios de conclusão.
+- O plano de teste é um artefato de planejamento e não substitui o gerenciamento do projeto.
+- Atividades contínuas de QA possuem características diferentes das iniciativas organizadas como projetos.
+- O ciclo de vida do projeto permite organizar o trabalho desde a iniciação até o encerramento.
+- As equipes de teste podem ser organizadas em estruturas centralizadas, integradas ou híbridas.
+- O gerenciamento depende da colaboração entre diferentes profissionais e stakeholders.
+- A qualidade precisa ser considerada durante todo o ciclo de vida do software.
+- Novas tecnologias e modelos de desenvolvimento ampliam os desafios da gestão de testes.
 
 A principal mensagem deste capítulo é que a qualidade de software não depende apenas da capacidade técnica de identificar defeitos, mas também da capacidade organizacional de planejar, coordenar e acompanhar as atividades que permitem avaliar o produto.
 
@@ -650,12 +670,12 @@ Uma empresa de tecnologia está desenvolvendo um novo sistema ERP destinado a em
 
 A solução contemplará módulos de:
 
-* Financeiro.
-* Compras.
-* Vendas.
-* Estoque.
-* Gestão de clientes.
-* Relatórios gerenciais.
+- Financeiro.
+- Compras.
+- Vendas.
+- Estoque.
+- Gestão de clientes.
+- Relatórios gerenciais.
 
 O sistema será disponibilizado para diferentes clientes e precisará suportar integrações com instituições financeiras, serviços externos e sistemas de gestão.
 
@@ -666,6 +686,7 @@ A organização precisa estruturar um projeto de teste que permita avaliar o fun
 ### 1.11.1. Identificação dos desafios
 
 Durante a reunião inicial, os responsáveis pelo projeto identificaram algumas dificuldades:
+
 1. O cronograma de desenvolvimento já está definido, mas não existe um planejamento específico para os testes.
 2. A equipe de QA possui poucos profissionais disponíveis.
 3. Os ambientes de homologação ainda não estão preparados.
@@ -688,12 +709,13 @@ Observe que essas decisões não envolvem ainda a elaboração detalhada dos cas
 ### 1.11.3. Definição das responsabilidades
 
 A empresa decide organizar uma estrutura com:
-* Um gerente de projetos responsável pela coordenação geral.
-* Um gerente de testes responsável pelo planejamento e acompanhamento das atividades de teste.
-* Um QA Lead responsável pela coordenação operacional.
-* Profissionais especializados em testes funcionais, API e performance.
-* Desenvolvedores responsáveis pelo apoio técnico e correção dos defeitos.
-* Representantes do negócio responsáveis pela homologação.
+
+- Um gerente de projetos responsável pela coordenação geral.
+- Um gerente de testes responsável pelo planejamento e acompanhamento das atividades de teste.
+- Um QA Lead responsável pela coordenação operacional.
+- Profissionais especializados em testes funcionais, API e performance.
+- Desenvolvedores responsáveis pelo apoio técnico e correção dos defeitos.
+- Representantes do negócio responsáveis pela homologação.
 
 Essa estrutura permite distribuir responsabilidades e estabelecer canais de comunicação.
 
@@ -706,8 +728,9 @@ Em vez de simplesmente aguardar, o gerente de testes registra a dependência, av
 Também é identificado que o módulo financeiro apresenta maior criticidade para o negócio. Diante disso, a equipe decide priorizar as atividades relacionadas a pagamentos, transferências e conciliação financeira.
 
 Essas decisões demonstram dois aspectos importantes do gerenciamento:
-* A capacidade de identificar e administrar dependências.
-* A utilização de critérios de risco e impacto para orientar prioridades.
+
+- A capacidade de identificar e administrar dependências.
+- A utilização de critérios de risco e impacto para orientar prioridades.
 
 ### 1.11.5. O que aprendemos com o Projeto Alfa?
 
