@@ -7,9 +7,7 @@ sample: false
 
 # 2. Planejamento e Estruturação de Projetos de Teste
 
-*Transformando objetivos de qualidade em escopo, atividades e entregáveis.*
-
-*Transformando objetivos de qualidade em escopo, atividades e entregáveis.*
+_Transformando objetivos de qualidade em escopo, atividades e entregáveis._
 
 ## 2.1. Introdução: do problema ao planejamento do projeto de teste
 
@@ -20,12 +18,13 @@ Também conhecemos o Projeto Alfa, uma iniciativa fictícia de uma empresa de te
 O sistema contemplará módulos financeiro, compras, vendas, estoque, gestão de clientes e relatórios gerenciais. Além disso, precisará estabelecer integrações com instituições financeiras, serviços externos e outros sistemas de gestão.
 
 Durante a organização inicial do projeto, foram identificados alguns desafios:
-* O cronograma de desenvolvimento já está definido, mas não existe um planejamento específico para os testes.
-* A equipe de QA possui poucos profissionais disponíveis.
-* Os ambientes de homologação ainda não estão preparados.
-* Existem dependências de sistemas externos.
-* O prazo para disponibilização do ERP é limitado.
-* A organização ainda não definiu indicadores para acompanhar os resultados dos testes.
+
+- O cronograma de desenvolvimento já está definido, mas não existe um planejamento específico para os testes.
+- A equipe de QA possui poucos profissionais disponíveis.
+- Os ambientes de homologação ainda não estão preparados.
+- Existem dependências de sistemas externos.
+- O prazo para disponibilização do ERP é limitado.
+- A organização ainda não definiu indicadores para acompanhar os resultados dos testes.
 
 Essas condições demonstram que a empresa precisa estruturar adequadamente o projeto de teste antes de iniciar sua execução.
 
@@ -57,13 +56,14 @@ No contexto de teste de software, planejar significa compreender o que precisa s
 O planejamento também contribui para alinhar as expectativas dos diferentes envolvidos. Gestores, desenvolvedores, profissionais de QA, representantes do negócio e usuários precisam compreender o que será realizado e quais resultados poderão ser apresentados.
 
 Quando esse alinhamento não acontece, surgem situações como:
-* Expectativas diferentes sobre a abrangência dos testes.
-* Funcionalidades importantes não incluídas na avaliação.
-* Atividades executadas sem relação clara com os objetivos.
-* Dificuldades para identificar responsabilidades.
-* Entregáveis não definidos ou produzidos de maneira inconsistente.
-* Divergências sobre o que significa concluir os testes.
-* Necessidade de retrabalho em razão de decisões tomadas tardiamente.
+
+- Expectativas diferentes sobre a abrangência dos testes.
+- Funcionalidades importantes não incluídas na avaliação.
+- Atividades executadas sem relação clara com os objetivos.
+- Dificuldades para identificar responsabilidades.
+- Entregáveis não definidos ou produzidos de maneira inconsistente.
+- Divergências sobre o que significa concluir os testes.
+- Necessidade de retrabalho em razão de decisões tomadas tardiamente.
 
 Um projeto de teste bem estruturado reduz essas dificuldades porque estabelece uma referência comum para os participantes.
 
@@ -78,12 +78,13 @@ Imagine que o Projeto Alfa disponibilize inicialmente o módulo de vendas. A equ
 Nesse cenário, os profissionais podem executar diversos testes sem que exista uma visão completa do trabalho necessário.
 
 O planejamento procura responder a perguntas fundamentais:
-* Por que testar? Qual necessidade justifica a iniciativa?
-* O que testar? Quais produtos, módulos, funcionalidades e características serão avaliados?
-* Como testar? Quais abordagens, níveis e tipos de teste serão utilizados?
-* Quais resultados produzir? Quais entregáveis deverão ser apresentados?
-* Quem participa? Quais profissionais e stakeholders estarão envolvidos?
-* Quais condições são necessárias? Quais ambientes, ferramentas, dados e acessos deverão estar disponíveis?
+
+- Por que testar? Qual necessidade justifica a iniciativa?
+- O que testar? Quais produtos, módulos, funcionalidades e características serão avaliados?
+- Como testar? Quais abordagens, níveis e tipos de teste serão utilizados?
+- Quais resultados produzir? Quais entregáveis deverão ser apresentados?
+- Quem participa? Quais profissionais e stakeholders estarão envolvidos?
+- Quais condições são necessárias? Quais ambientes, ferramentas, dados e acessos deverão estar disponíveis?
 
 As respostas ajudam a transformar uma solicitação genérica em uma iniciativa estruturada.
 
@@ -125,15 +126,16 @@ Um objetivo bem definido ajuda a equipe a compreender a finalidade do trabalho e
 
 Embora estejam relacionados, é importante diferenciar os objetivos gerais do projeto dos objetivos específicos das atividades de teste. O objetivo do projeto de teste representa o resultado mais amplo que a iniciativa pretende alcançar. Os objetivos dos testes descrevem aquilo que se deseja avaliar ou demonstrar por meio das atividades de verificação e validação. Considere uma empresa que esteja desenvolvendo um sistema de gestão financeira.
 
-O objetivo do projeto de teste poderia ser: *Avaliar a qualidade do módulo financeiro antes de sua disponibilização aos usuários, produzindo evidências sobre o funcionamento das operações financeiras, a integridade dos dados e a conformidade com as regras de negócio estabelecidas.*
+O objetivo do projeto de teste poderia ser: _Avaliar a qualidade do módulo financeiro antes de sua disponibilização aos usuários, produzindo evidências sobre o funcionamento das operações financeiras, a integridade dos dados e a conformidade com as regras de negócio estabelecidas._
 
 A partir desse objetivo geral, podem ser definidos objetivos específicos:
-* Verificar se as operações de pagamento são processadas corretamente.
-* Avaliar a consistência dos saldos e registros financeiros.
-* Verificar a integração com instituições financeiras.
-* Identificar falhas que possam comprometer as operações.
-* Avaliar o comportamento do sistema diante de diferentes condições de utilização.
-* Produzir evidências que apoiam a decisão de disponibilização do módulo.
+
+- Verificar se as operações de pagamento são processadas corretamente.
+- Avaliar a consistência dos saldos e registros financeiros.
+- Verificar a integração com instituições financeiras.
+- Identificar falhas que possam comprometer as operações.
+- Avaliar o comportamento do sistema diante de diferentes condições de utilização.
+- Produzir evidências que apoiam a decisão de disponibilização do módulo.
 
 Observe que os objetivos específicos tornam mais clara a finalidade das atividades de teste.
 
@@ -166,16 +168,17 @@ Os objetivos do projeto de teste não devem ser definidos exclusivamente a parti
 Em um ERP, por exemplo, uma falha na apresentação de um relatório pode ter impacto diferente de uma falha no cálculo de pagamentos ou na atualização do estoque.
 
 Por isso, a definição dos objetivos precisa considerar:
-* Necessidades dos usuários.
-* Regras e processos de negócio.
-* Criticidade das funcionalidades.
-* Impactos financeiros e operacionais.
-* Obrigações legais e contratuais aplicáveis.
-* Expectativas relacionadas à segurança e à disponibilidade.
+
+- Necessidades dos usuários.
+- Regras e processos de negócio.
+- Criticidade das funcionalidades.
+- Impactos financeiros e operacionais.
+- Obrigações legais e contratuais aplicáveis.
+- Expectativas relacionadas à segurança e à disponibilidade.
 
 #### Aplicação ao Projeto Alfa
 
-O objetivo geral do projeto de teste será: *Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiam a decisão de liberação do sistema.*
+O objetivo geral do projeto de teste será: _Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiam a decisão de liberação do sistema._
 
 Esse objetivo será utilizado como referência para definir o escopo e organizar o trabalho nas próximas seções.
 
@@ -200,14 +203,15 @@ Por exemplo, considere o módulo financeiro de um ERP.
 Seu escopo de produto pode incluir funcionalidades de pagamentos, recebimentos, transferências e conciliação.
 
 Já o escopo do projeto de teste pode contemplar:
-* Análise dos requisitos financeiros.
-* Definição das condições e dos cenários de teste.
-* Preparação dos dados necessários.
-* Execução dos testes funcionais.
-* Avaliação das integrações financeiras.
-* Registro e acompanhamento dos defeitos.
-* Retestes e testes de regressão relacionados às correções.
-* consolidação dos resultados.
+
+- Análise dos requisitos financeiros.
+- Definição das condições e dos cenários de teste.
+- Preparação dos dados necessários.
+- Execução dos testes funcionais.
+- Avaliação das integrações financeiras.
+- Registro e acompanhamento dos defeitos.
+- Retestes e testes de regressão relacionados às correções.
+- consolidação dos resultados.
 
 Essa distinção evita confundir as funcionalidades que serão avaliadas com o trabalho necessário para avaliá-las.
 
@@ -254,20 +258,22 @@ Considere o seguinte exemplo para o Projeto Alfa:
 #### Projeto Alfa — Delimitação inicial do escopo
 
 #### Dentro do escopo Atividades contempladas
-* Testes funcionais dos módulos financeiro, compras, vendas, estoque, clientes e relatórios.
-* Testes de integração entre os módulos do ERP.
-* Testes das APIs e integrações externas previstas.
-* Testes de performance dos fluxos considerados críticos.
-* Avaliações de segurança definidas para o projeto.
-* Testes de regressão relacionados às alterações e correções.
-* Homologação das funcionalidades pelos representantes do negócio.
+
+- Testes funcionais dos módulos financeiro, compras, vendas, estoque, clientes e relatórios.
+- Testes de integração entre os módulos do ERP.
+- Testes das APIs e integrações externas previstas.
+- Testes de performance dos fluxos considerados críticos.
+- Avaliações de segurança definidas para o projeto.
+- Testes de regressão relacionados às alterações e correções.
+- Homologação das funcionalidades pelos representantes do negócio.
 
 #### Fora do escopo Atividades não contempladas
-* Desenvolvimento de novas funcionalidades do ERP.
-* Correção direta do código pela equipe de testes.
-* Testes de infraestrutura física dos clientes.
-* Avaliação de sistemas externos que não estejam relacionados às integrações previstas.
-* Certificação independente do produto por uma entidade externa.
+
+- Desenvolvimento de novas funcionalidades do ERP.
+- Correção direta do código pela equipe de testes.
+- Testes de infraestrutura física dos clientes.
+- Avaliação de sistemas externos que não estejam relacionados às integrações previstas.
+- Certificação independente do produto por uma entidade externa.
 
 As exclusões apresentadas são decisões de planejamento para o exemplo. Em um projeto real, precisam ser validadas com os responsáveis pelo produto e pelo negócio.
 
@@ -276,14 +282,15 @@ As exclusões apresentadas são decisões de planejamento para o exemplo. Em um 
 A definição do escopo não deve depender apenas da quantidade de funcionalidades existentes.
 
 É necessário considerar fatores como:
-* Importância da funcionalidade para o negócio.
-* Impacto potencial de uma falha.
-* Complexidade técnica.
-* Quantidade de integrações.
-* Histórico de defeitos.
-* Frequência de utilização.
-* Exigências legais ou contratuais.
-* Disponibilidade de recursos e ambientes.
+
+- Importância da funcionalidade para o negócio.
+- Impacto potencial de uma falha.
+- Complexidade técnica.
+- Quantidade de integrações.
+- Histórico de defeitos.
+- Frequência de utilização.
+- Exigências legais ou contratuais.
+- Disponibilidade de recursos e ambientes.
 
 Uma funcionalidade utilizada frequentemente e responsável por operações financeiras críticas pode exigir uma avaliação mais abrangente do que uma funcionalidade administrativa de baixo impacto.
 
@@ -314,6 +321,7 @@ Compreender essas diferenças é importante para evitar interpretações equivoc
 Os requisitos do projeto de teste representam necessidades e condições que precisam ser atendidas para que a iniciativa alcance seus objetivos. Podem estar relacionados ao produto, aos processos, aos ambientes, à documentação, à segurança e aos resultados esperados.
 
 Exemplos:
+
 - O ambiente de homologação deverá estar disponível antes da execução dos testes de sistema.
 - Os testes de integração deverão considerar as interfaces previstas entre os módulos.
 - Os resultados das execuções deverão ser registrados em uma ferramenta de gestão de testes.
@@ -328,6 +336,7 @@ Exemplos:
 Premissas são condições consideradas verdadeiras para fins de planejamento, embora ainda possam depender de confirmação. Elas ajudam a construir o planejamento quando não existem todas as informações necessárias.
 
 Exemplos:
+
 - A equipe de desenvolvimento disponibilizará as versões do ERP conforme o planejamento acordado.
 - Os ambientes de homologação estarão disponíveis durante as atividades previstas.
 - Os representantes do negócio participarão das sessões de validação.
@@ -343,12 +352,13 @@ Por exemplo, se o planejamento considerar que os serviços externos estarão dis
 Restrições representam limitações que condicionam a realização do projeto. Podem estar relacionadas a prazo, orçamento, equipe, infraestrutura, tecnologia, contratos ou políticas organizacionais.
 
 Exemplos:
-* A equipe de QA possui quantidade limitada de profissionais.
-* O projeto precisa concluir os testes antes da data prevista para implantação.
-* A organização dispõe de um número restrito de ambientes.
-* Determinadas ferramentas não podem ser adquiridas durante o projeto.
-* Os testes deverão utilizar tecnologias e plataformas já homologadas pela empresa.
-* O acesso aos dados de produção é proibido.
+
+- A equipe de QA possui quantidade limitada de profissionais.
+- O projeto precisa concluir os testes antes da data prevista para implantação.
+- A organização dispõe de um número restrito de ambientes.
+- Determinadas ferramentas não podem ser adquiridas durante o projeto.
+- Os testes deverão utilizar tecnologias e plataformas já homologadas pela empresa.
+- O acesso aos dados de produção é proibido.
 
 As restrições precisam ser consideradas durante o planejamento porque influenciam as decisões sobre o escopo e a abordagem. Uma restrição de equipe, por exemplo, pode exigir priorização das funcionalidades críticas ou participação de profissionais de outras áreas.
 
@@ -359,11 +369,12 @@ Dependências representam relações nas quais uma atividade ou resultado depend
 Em projetos de teste, essas relações são especialmente importantes porque diversas atividades dependem de condições que não estão sob controle direto da equipe de QA.
 
 Exemplos:
-* A execução dos testes de sistema depende da disponibilização de uma versão integrada do ERP.
-* Os testes de integração dependem da disponibilidade das APIs externas.
-* A homologação depende da participação dos representantes do negócio.
-* Os testes de performance dependem da preparação da infraestrutura.
-* A execução de determinados testes de segurança depende da autorização e da disponibilização do ambiente adequado.
+
+- A execução dos testes de sistema depende da disponibilização de uma versão integrada do ERP.
+- Os testes de integração dependem da disponibilidade das APIs externas.
+- A homologação depende da participação dos representantes do negócio.
+- Os testes de performance dependem da preparação da infraestrutura.
+- A execução de determinados testes de segurança depende da autorização e da disponibilização do ambiente adequado.
 
 Uma dependência não representa necessariamente um problema. Entretanto, quando não é identificada e acompanhada, pode provocar atrasos, interrupções e retrabalho.
 
@@ -500,12 +511,13 @@ Embora relacionados, esses conceitos não são iguais. Os critérios de aceitaç
 Os critérios de conclusão dos testes estabelecem as condições para considerar que as atividades de teste foram suficientemente concluídas.
 
 Exemplos de critérios de conclusão:
-* Os testes previstos para o escopo foram executados ou possuem justificativa formal para não execução.
-* Os defeitos críticos identificados foram tratados conforme as decisões estabelecidas.
-* Os resultados das atividades foram registrados.
-* As limitações e os riscos residuais foram documentados.
-* Os stakeholders responsáveis receberam os resultados.
-* Os responsáveis pela decisão de liberação foram informados sobre as evidências e limitações.
+
+- Os testes previstos para o escopo foram executados ou possuem justificativa formal para não execução.
+- Os defeitos críticos identificados foram tratados conforme as decisões estabelecidas.
+- Os resultados das atividades foram registrados.
+- As limitações e os riscos residuais foram documentados.
+- Os stakeholders responsáveis receberam os resultados.
+- Os responsáveis pela decisão de liberação foram informados sobre as evidências e limitações.
 
 A conclusão das atividades de teste não significa necessariamente que o produto esteja livre de defeitos.
 
@@ -536,6 +548,7 @@ A EAP organiza o escopo do projeto em níveis hierárquicos. No nível mais alto
 Essa decomposição permite visualizar o projeto de maneira estruturada. Considere uma iniciativa de teste para um ERP.
 
 Em vez de apresentar uma lista extensa de atividades sem organização, podemos agrupar o trabalho em grandes componentes:
+
 1. Gerenciamento do projeto.
 2. Planejamento dos testes.
 3. Preparação da infraestrutura.
@@ -558,8 +571,9 @@ Em outras palavras, a EAP deve representar o trabalho total do projeto. Se o esc
 Também não deve incluir atividades que não façam parte do escopo aprovado.
 
 O princípio dos 100% ajuda a evitar duas situações:
-* Omissão: atividades necessárias deixam de ser representadas.
-* Excesso: atividades sem relação com o escopo são incorporadas indevidamente.
+
+- Omissão: atividades necessárias deixam de ser representadas.
+- Excesso: atividades sem relação com o escopo são incorporadas indevidamente.
 
 ### 2.7.4. EAP orientada a entregáveis
 
@@ -581,13 +595,13 @@ Por isso, pode ser utilizado o Dicionário da EAP.
 
 Esse documento complementa a estrutura e apresenta informações sobre os pacotes de trabalho, como:
 
-* Código de identificação.
-* Nome do pacote de trabalho.
-* Descrição do trabalho.
-* Entregáveis associados.
-* Responsável.
-* Critérios de aceitação.
-* Premissas e restrições relevantes.
+- Código de identificação.
+- Nome do pacote de trabalho.
+- Descrição do trabalho.
+- Entregáveis associados.
+- Responsável.
+- Critérios de aceitação.
+- Premissas e restrições relevantes.
 
 Exemplo:
 
@@ -621,22 +635,23 @@ O desafio é encontrar um nível adequado de detalhamento.
 
 ### 2.8.1. Do componente ao pacote de trabalho
 
-Considere o componente:
-4. Execução dos testes - Esse componente ainda representa um conjunto amplo de atividades.
+Considere o componente: 4. Execução dos testes - Esse componente ainda representa um conjunto amplo de atividades.
 Podemos decompor o trabalho em:
-* 4.1. Testes funcionais.
-* 4.2. Testes de integração.
-* 4.3. Testes de performance.
-* 4.4. Testes de segurança.
-* 4.5. Testes de regressão.
+
+- 4.1. Testes funcionais.
+- 4.2. Testes de integração.
+- 4.3. Testes de performance.
+- 4.4. Testes de segurança.
+- 4.5. Testes de regressão.
 
 Cada componente pode ser detalhado novamente. Por exemplo:
 4.1. Testes funcionais
-* 4.1.1. Preparar cenários de teste.
-* 4.1.2. Preparar dados de teste.
-* 4.1.3. Executar cenários.
-* 4.1.4. Registrar resultados.
-* 4.1.5. Consolidar evidências.
+
+- 4.1.1. Preparar cenários de teste.
+- 4.1.2. Preparar dados de teste.
+- 4.1.3. Executar cenários.
+- 4.1.4. Registrar resultados.
+- 4.1.5. Consolidar evidências.
 
 A decomposição continua até que o trabalho possa ser compreendido, atribuído e acompanhado de maneira adequada.
 
@@ -645,12 +660,13 @@ A decomposição continua até que o trabalho possa ser compreendido, atribuído
 Um pacote de trabalho precisa apresentar características que facilitem sua gestão.
 
 Entre elas:
-* Possuir descrição clara.
-* Representar uma parte identificável do escopo.
-* Ter um resultado verificável.
-* Permitir a identificação de um responsável.
-* Possuir critérios de conclusão ou aceitação.
-* Ser suficientemente detalhado para apoiar o planejamento.
+
+- Possuir descrição clara.
+- Representar uma parte identificável do escopo.
+- Ter um resultado verificável.
+- Permitir a identificação de um responsável.
+- Possuir critérios de conclusão ou aceitação.
+- Ser suficientemente detalhado para apoiar o planejamento.
 
 Por exemplo, “realizar todos os testes do ERP” não é um bom pacote de trabalho, pois representa uma atividade muito ampla e não permite identificar claramente o que precisa ser produzido. Já “executar os testes funcionais do processo de pagamento” apresenta um escopo mais delimitado e permite identificar o resultado esperado.
 
@@ -663,10 +679,11 @@ Um projeto pequeno pode utilizar uma EAP com poucos níveis. Um projeto corporat
 O detalhamento também deve permitir que os responsáveis compreendam o trabalho sem transformar a estrutura em uma lista excessivamente fragmentada.
 
 Uma orientação prática é avaliar se cada pacote de trabalho permite responder:
-* O que precisa ser realizado?
-* Qual resultado deverá ser produzido?
-* Quem será responsável?
-* Como será verificada sua conclusão?
+
+- O que precisa ser realizado?
+- Qual resultado deverá ser produzido?
+- Quem será responsável?
+- Como será verificada sua conclusão?
 
 Se essas perguntas não puderem ser respondidas, talvez seja necessário detalhar melhor o componente.
 
@@ -693,11 +710,12 @@ Embora a elaboração detalhada do cronograma seja tema do próximo capítulo, c
 Uma dependência representa uma relação lógica entre duas ou mais atividades.
 
 Em projetos de teste, podemos identificar situações como:
-* A preparação dos dados depende da definição dos cenários.
-* A execução dos testes depende da disponibilidade do ambiente.
-* Os testes de integração dependem da disponibilização dos serviços relacionados.
-* A homologação depende da existência de uma versão adequada do sistema.
-* O relatório final depende da consolidação dos resultados.
+
+- A preparação dos dados depende da definição dos cenários.
+- A execução dos testes depende da disponibilidade do ambiente.
+- Os testes de integração dependem da disponibilização dos serviços relacionados.
+- A homologação depende da existência de uma versão adequada do sistema.
+- O relatório final depende da consolidação dos resultados.
 
 Essas relações precisam ser identificadas durante o planejamento.
 
@@ -741,11 +759,11 @@ A identificação das dependências permite antecipar situações que podem comp
 
 Entre as possíveis ações estão:
 
-* Antecipar a solicitação de acesso aos serviços.
-* Utilizar ambientes simulados, quando tecnicamente viável.
-* Preparar testes que não dependam da integração externa.
-* Reorganizar a sequência das atividades.
-* Comunicar os riscos aos stakeholders.
+- Antecipar a solicitação de acesso aos serviços.
+- Utilizar ambientes simulados, quando tecnicamente viável.
+- Preparar testes que não dependam da integração externa.
+- Reorganizar a sequência das atividades.
+- Comunicar os riscos aos stakeholders.
 
 A identificação antecipada das dependências não elimina os problemas, mas aumenta a capacidade de resposta do projeto.
 
@@ -763,10 +781,10 @@ Em um projeto de teste conduzido em ciclos curtos, pode existir um planejamento 
 
 Por exemplo, no Projeto Alfa, a equipe pode organizar o trabalho em ciclos:
 
-* Primeiro ciclo: cadastro de clientes e funcionalidades básicas.
-* Segundo ciclo: processos de vendas e integração com estoque.
-* Terceiro ciclo: operações financeiras e integração bancária.
-* Quarto ciclo: relatórios, performance e validações complementares.
+- Primeiro ciclo: cadastro de clientes e funcionalidades básicas.
+- Segundo ciclo: processos de vendas e integração com estoque.
+- Terceiro ciclo: operações financeiras e integração bancária.
+- Quarto ciclo: relatórios, performance e validações complementares.
 
 A definição dos ciclos precisa considerar as prioridades do produto, as dependências e os riscos identificados.
 
@@ -780,13 +798,13 @@ Entretanto, é importante compreender que o backlog do produto e o escopo do pro
 
 O escopo do projeto de teste precisa considerar também atividades que podem não estar representadas diretamente como funcionalidades do produto, como:
 
-* Preparação de ambientes.
-* Configuração de ferramentas.
-* Testes de integração.
-* Avaliações de segurança.
-* Testes de performance.
-* Gestão de defeitos.
-* Consolidação de evidências.
+- Preparação de ambientes.
+- Configuração de ferramentas.
+- Testes de integração.
+- Avaliações de segurança.
+- Testes de performance.
+- Gestão de defeitos.
+- Consolidação de evidências.
 
 Portanto, o planejamento dos testes precisa considerar o conjunto de atividades necessárias para avaliar adequadamente o produto.
 
@@ -798,11 +816,11 @@ Esses critérios devem ser definidos de maneira clara e compartilhada entre os e
 
 Por exemplo, uma história de usuário relacionada ao pagamento de uma compra pode apresentar os seguintes critérios:
 
-* O sistema deve permitir registrar um pagamento válido.
-* O saldo da obrigação deve ser atualizado corretamente.
-* O sistema deve impedir o registro de valores inválidos.
-* A operação deve gerar o registro correspondente.
-* O usuário deve receber uma confirmação do resultado.
+- O sistema deve permitir registrar um pagamento válido.
+- O saldo da obrigação deve ser atualizado corretamente.
+- O sistema deve impedir o registro de valores inválidos.
+- A operação deve gerar o registro correspondente.
+- O usuário deve receber uma confirmação do resultado.
 
 Além dos critérios específicos de cada funcionalidade, algumas equipes utilizam uma definição de pronto, conhecida como Definition of Done (DoD). A Definition of Done estabelece condições compartilhadas que precisam ser atendidas para considerar um incremento concluído.
 
@@ -815,10 +833,11 @@ Os critérios de aceitação e a Definition of Done são complementares, mas nã
 A utilização de métodos ágeis não elimina a necessidade de compreender e organizar o escopo. Uma EAP pode ser utilizada para representar os grandes resultados de uma iniciativa, enquanto o detalhamento das atividades acontece nos backlogs, quadros de trabalho e ciclos de desenvolvimento.
 
 Por exemplo:
-* A EAP apresenta os grandes componentes do projeto de teste.
-* O backlog organiza os itens de trabalho priorizados.
-* As histórias de usuário e os critérios de aceitação orientam a validação das funcionalidades.
-* As tarefas detalham o trabalho necessário em cada ciclo.
+
+- A EAP apresenta os grandes componentes do projeto de teste.
+- O backlog organiza os itens de trabalho priorizados.
+- As histórias de usuário e os critérios de aceitação orientam a validação das funcionalidades.
+- As tarefas detalham o trabalho necessário em cada ciclo.
 
 Esses instrumentos possuem finalidades diferentes, mas podem trabalhar de maneira integrada.
 
@@ -847,12 +866,13 @@ O objetivo é demonstrar como uma necessidade inicialmente genérica pode ser tr
 Uma empresa de tecnologia está desenvolvendo um novo sistema ERP destinado a empresas de médio porte.
 
 A solução contemplará os seguintes módulos:
-* Financeiro.
-* Compras.
-* Vendas.
-* Estoque.
-* Gestão de clientes.
-* Relatórios gerenciais.
+
+- Financeiro.
+- Compras.
+- Vendas.
+- Estoque.
+- Gestão de clientes.
+- Relatórios gerenciais.
 
 O sistema será disponibilizado para diferentes clientes e precisará suportar integrações com instituições financeiras, serviços externos e outros sistemas de gestão.
 
@@ -873,6 +893,7 @@ O primeiro passo é estabelecer o objetivo geral da iniciativa.
 Avaliar a qualidade do novo ERP antes de sua disponibilização aos clientes, verificando o funcionamento dos módulos de negócio, a integração entre seus componentes e o atendimento aos requisitos funcionais e não funcionais prioritários, produzindo evidências que apoiam a decisão de liberação do sistema.
 
 A partir desse objetivo, são definidos os seguintes objetivos específicos:
+
 1. Verificar o funcionamento das principais funcionalidades dos seis módulos.
 2. Avaliar a consistência das informações compartilhadas entre os módulos.
 3. Verificar as integrações com os serviços externos previstos.
@@ -892,11 +913,12 @@ A equipe define que o projeto contemplará as seguintes frentes:
 <table><thead><tr><th>Frente de trabalho</th><th>Abrangência</th></tr></thead><tbody><tr><td>Testes de performance</td><td>Avaliação do comportamento do sistema em condições de utilização definidas.</td></tr><tr><td>Testes de segurança</td><td>Verificação dos aspectos de segurança priorizados para o projeto.</td></tr><tr><td>Testes de regressão</td><td>Verificação de funcionalidades impactadas por alterações e correções.</td></tr><tr><td>Homologação</td><td>Validação das funcionalidades pelos representantes do negócio.</td></tr></tbody></table>
 
 Também são registradas as principais exclusões:
-* Desenvolvimento de novas funcionalidades.
-* Correção direta do código pela equipe de QA.
-* Avaliação de infraestrutura física dos clientes.
-* Certificação externa independente.
-* Testes de sistemas sem relação com as integrações previstas.
+
+- Desenvolvimento de novas funcionalidades.
+- Correção direta do código pela equipe de QA.
+- Avaliação de infraestrutura física dos clientes.
+- Certificação externa independente.
+- Testes de sistemas sem relação com as integrações previstas.
 
 Essa delimitação permite alinhar as expectativas e estabelecer os limites da iniciativa.
 
@@ -925,44 +947,47 @@ Com os objetivos, o escopo e os entregáveis identificados, a equipe começa a d
 1.0 — Projeto Alfa: Testes do ERP
 
 1.1 — Gerenciamento do projeto
-* 1.1.1 — Organização e acompanhamento
-* 1.1.2 — Comunicação e controle
-* 1.1.3 — Gestão de mudanças
+
+- 1.1.1 — Organização e acompanhamento
+- 1.1.2 — Comunicação e controle
+- 1.1.3 — Gestão de mudanças
 
 1.2 — Planejamento dos testes
-* 1.2.1 — Definição dos objetivos e escopo
-* 1.2.2 — Elaboração do plano de teste
-* 1.2.3 — Definição dos critérios de aceitação
-* 1.2.4 — Matriz de rastreabilidade
+
+- 1.2.1 — Definição dos objetivos e escopo
+- 1.2.2 — Elaboração do plano de teste
+- 1.2.3 — Definição dos critérios de aceitação
+- 1.2.4 — Matriz de rastreabilidade
 
 1.3 — Preparação da infraestrutura
-* 1.3.1 — Preparação do ambiente
-* 1.3.2 — Configuração das ferramentas
-* 1.3.3 — Preparação dos dados
-* 1.3.4 — Validação dos acessos e integrações
+
+- 1.3.1 — Preparação do ambiente
+- 1.3.2 — Configuração das ferramentas
+- 1.3.3 — Preparação dos dados
+- 1.3.4 — Validação dos acessos e integrações
 
 **1.4 — Execução dos testes**
 
-* 1.4.1 — Testes funcionais
-* 1.4.2 — Testes de integração e API
-* 1.4.3 — Testes de performance
-* 1.4.4 — Testes de segurança
-* 1.4.5 — Testes de regressão
-* 1.4.6 — Homologação
+- 1.4.1 — Testes funcionais
+- 1.4.2 — Testes de integração e API
+- 1.4.3 — Testes de performance
+- 1.4.4 — Testes de segurança
+- 1.4.5 — Testes de regressão
+- 1.4.6 — Homologação
 
 **1.5 — Gestão de defeitos**
 
-* 1.5.1 — Registro e classificação
-* 1.5.2 — Acompanhamento das correções
-* 1.5.3 — Retestes
-* 1.5.4 — consolidação dos resultados
+- 1.5.1 — Registro e classificação
+- 1.5.2 — Acompanhamento das correções
+- 1.5.3 — Retestes
+- 1.5.4 — consolidação dos resultados
 
 **1.6 — Encerramento**
 
-* 1.6.1 — consolidação das evidências
-* 1.6.2 — Relatório final
-* 1.6.3 — Registro de lições aprendidas
-* 1.6.4 — Comunicação do encerramento
+- 1.6.1 — consolidação das evidências
+- 1.6.2 — Relatório final
+- 1.6.3 — Registro de lições aprendidas
+- 1.6.4 — Comunicação do encerramento
 
 A EAP apresenta os principais componentes do trabalho, permitindo que a equipe compreenda o que precisa ser realizado.
 
@@ -991,14 +1016,15 @@ A identificação dessas dependências permitirá construir o cronograma no pró
 Ao final dessa etapa, a organização passa a possuir uma visão estruturada do projeto.
 
 O que antes era apenas uma solicitação genérica — testar o novo ERP — transforma-se em uma iniciativa com:
-* Objetivos definidos.
-* Escopo delimitado.
-* Requisitos identificados.
-* Premissas e restrições registradas.
-* Dependências conhecidas.
-* Entregáveis estabelecidos.
-* Critérios de aceitação identificados.
-* Trabalho decomposto em uma EAP.
+
+- Objetivos definidos.
+- Escopo delimitado.
+- Requisitos identificados.
+- Premissas e restrições registradas.
+- Dependências conhecidas.
+- Entregáveis estabelecidos.
+- Critérios de aceitação identificados.
+- Trabalho decomposto em uma EAP.
 
 Ainda será necessário estimar o esforço, identificar os recursos necessários e elaborar o cronograma. Esses elementos serão aprofundados no próximo capítulo.
 
