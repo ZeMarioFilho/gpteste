@@ -10,13 +10,16 @@ describe("conteúdo do portal", () => {
   });
   it("material sem link fica em preparação", () => {
     expect(getLink("ebook-pdf")).toMatch(/^\/__l5e\/assets-v1\/.*\.pdf$/);
-    expect(getLink("aula-3-slides")).toBeNull();
+    expect(getLink("aula-4-slides")).toBeNull();
   });
   it.each(["slides", "audio", "video-resumo", "infografico", "mapa-mental"])("disponibiliza %s da Aula 01", (tipo) => {
     expect(getLink(`aula-1-${tipo}`)).toMatch(/^\/__l5e\/assets-v1\/.+/);
   });
   it.each(["slides", "audio", "video-resumo", "infografico", "mapa-mental"])("disponibiliza %s da Aula 02", (tipo) => {
     expect(getLink(`aula-2-${tipo}`)).toMatch(/^\/__l5e\/assets-v1\/.+/);
+  });
+  it.each(["slides", "audio", "video-resumo", "infografico", "mapa-mental"])("disponibiliza %s da Aula 03", (tipo) => {
+    expect(getLink(`aula-3-${tipo}`)).toMatch(/^\/__l5e\/assets-v1\/.+/);
   });
   it("filtra por categoria e aula", () => {
     const r = filterMateriais(materiais, { categoria: "Slides", aula: "aula-1" });
