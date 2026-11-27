@@ -50,7 +50,7 @@ describe("conteúdo do portal", () => {
     expect(chapterLabel([1])).toBe("Capítulo 1 do e-book");
     expect(chapterLabel([2, 3])).toBe("Capítulos 2 e 3 do e-book");
     expect(chapterLabel([4])).toBe("Capítulo 4 do e-book");
-    expect(chapterLabel([5, 6])).toBe("Capítulos 5 e 6 do e-book (6 em preparação)");
+    expect(chapterLabel([5, 6])).toBe("Capítulos 5 e 6 do e-book");
     expect(chapterLabel([])).toBe("Capítulo do e-book em preparação");
   });
 });
