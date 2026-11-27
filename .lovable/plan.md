@@ -25,7 +25,7 @@ Item "Quiz" também entra no menu superior. Tudo segue o visual atual; sem ident
 ## 3. Identificação do aluno (simplificada)
 - Uso livre sem cadastro: o navegador guarda um identificador anônimo e o histórico fica no servidor vinculado a ele.
 - "Guardar meu desempenho": o aluno informa nome de exibição e e-mail; o histórico anônimo passa a ficar ligado a esse e-mail.
-- Em outro dispositivo, basta informar o mesmo e-mail para recuperar o histórico.
+- Em outro dispositivo, basta informar o mesmo e-mail: o sistema vincula a nova sessão ao cadastro existente, sem criar outro cadastro nem sobrescrever dados. Se essa sessão já tinha atividade anônima, ela é somada ao histórico existente.
 - Sem senha, código, confirmação por e-mail ou serviço externo de autenticação.
 - Limitação aceita: quem souber o e-mail de um aluno consegue ver o desempenho dele no quiz. O histórico contém apenas estatísticas de estudo (nada sensível), e o aviso de privacidade no cadastro deixa isso claro.
 
@@ -43,9 +43,10 @@ questions 1─5 question_options
 - **students**: id, display_name (opcional), email (único, opcional até o cadastro), created_at.
 - **question_views**: student_id, question_id, filter_key (filtro selecionado, ex. `cap-2` ou `todos`), cycle (int), viewed_at.
 - **student_cycles**: student_id, filter_key, current_cycle.
-- **answers**: student_id, question_id, selected_letter, is_correct, mode (pratica/simulado), exam_id nulo, answered_at.
+- **question_versions**: question_id, version, cópia congelada de enunciado, alternativas, explicações e gabarito. Criada a cada importação nova ou alterada.
+- **answers**: student_id, question_id, question_version, selected_letter, is_correct, mode (pratica/simulado), exam_id nulo, answered_at.
 - **exams**: id, student_id, config (qtd, capítulos, dificuldade), started_at, finished_at, correct_count, total, score.
-- **exam_questions**: exam_id, question_id, position, option_order (ordem embaralhada), selected_letter, marked_for_review.
+- **exam_questions**: exam_id, question_id, question_version, position, option_order (ordem embaralhada), selected_letter, marked_for_review.
 - **review_marks**: student_id, question_id, created_at.
 - **consent_records**: student_id, granted (bool), text_version, recorded_at; revogação = novo registro com granted=false (histórico preservado).
 
@@ -62,13 +63,13 @@ Segurança (simples): o navegador não acessa as tabelas diretamente; tudo passa
 A ordem das alternativas é sorteada por entrega e salva (`option_order`). As respostas são gravadas pela letra original, então gabarito, explicações e histórico nunca se desalinham.
 
 ## 7. Importação Excel/JSON
-Página admin aceita a planilha (aba Questoes, colunas do modelo) ou o JSON (`schema_version` 1.0). Validações básicas: campos obrigatórios, 5 alternativas com explicação, resposta_correta entre A–E, valores válidos de dificuldade/nível/status, capítulo 1–6, IDs duplicados (no arquivo e no banco) e estrutura incompatível. Mostra prévia e lista de rejeitadas; grava ao confirmar; IDs existentes só são atualizados se o professor marcar "atualizar existentes".
+Página admin aceita a planilha (aba Questoes, colunas do modelo) ou o JSON (`schema_version` 1.0). Validações básicas: campos obrigatórios, 5 alternativas com explicação, resposta_correta entre A–E, valores válidos de dificuldade/nível/status, capítulo 1–6, IDs duplicados (no arquivo e no banco) e estrutura incompatível. Mostra prévia e lista de rejeitadas; grava ao confirmar; IDs existentes só são atualizados se o professor marcar "atualizar existentes"; cada atualização gera nova versão, e respostas e simulados anteriores continuam ligados à versão que o aluno viu, então resultados passados nunca mudam.
 
 ## 7b. Painel administrativo
 Total de questões; quantidade por capítulo, dificuldade e status; pesquisa por ID e assunto; lista de questões incompletas; lista de alunos que autorizaram comunicações (para uso futuro).
 
 ## 8. LGPD
-Consentimento opcional e desmarcado, com versão do texto e data; revogação pela página "Meu desempenho"; aviso de privacidade no cadastro (incluindo que o e-mail não é verificado); opção de excluir o histórico; dados mínimos (nome e e-mail). Nenhum serviço de envio de e-mail será integrado.
+Consentimento opcional e desmarcado, com versão do texto e data; revogação pela página "Meu desempenho"; aviso de privacidade no cadastro (incluindo que o e-mail não é verificado); exclusão do histórico apaga tudo do aluno (perfil, questões vistas, respostas, simulados, marcações e ciclos); apenas o registro mínimo de consentimento/revogação (data, versão do texto, sem nome) pode ser mantido como comprovação legal; dados mínimos (nome e e-mail). Nenhum serviço de envio de e-mail será integrado.
 
 ## 9. Etapas
 1. Ativar Lovable Cloud; criar tabelas; login do professor; importação Excel/JSON e painel administrativo (permite carregar as questões reais primeiro).
