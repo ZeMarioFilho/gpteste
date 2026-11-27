@@ -17,8 +17,8 @@ export type Material = {
 const datas = ["2026-11-14", "2026-11-25", "2026-11-27", "2026-11-28"];
 
 export const materiais: Material[] = [
-  { id: "plano-de-ensino", title: "Plano de Ensino da disciplina (PDF)", description: "Ementa, conteúdo programático e bibliografia.", category: "Plano de ensino", related: "Todas as aulas", linkKey: "plano-ensino-pdf", date: "2026-11-03" },
-  { id: "ebook", title: "E-book completo (PDF)", description: "Versão em PDF do e-book da disciplina.", category: "E-book", related: "Todos os capítulos", linkKey: "ebook-pdf", date: "2026-11-03" },
+  { id: "plano-de-ensino", title: "Plano de Ensino da disciplina (PDF)", description: "Ementa, conteúdo programático e bibliografia.", category: "Plano de ensino", related: "Todas as aulas", linkKey: "plano-ensino-pdf", date: "2026-11-27" },
+  { id: "ebook", title: "E-book completo (PDF)", description: "Versão em PDF do e-book da disciplina.", category: "E-book", related: "Todos os capítulos", linkKey: "ebook-pdf", date: "2026-11-27" },
   ...datas.flatMap((date, i): Material[] => {
     const n = i + 1;
     const nn = String(n).padStart(2, "0");

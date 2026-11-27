@@ -9,7 +9,7 @@ describe("conteúdo do portal", () => {
     expect(planoDeEnsino.cargaHoraria).toBe("20 h");
   });
   it("material sem link fica em preparação", () => {
-    expect(getLink("ebook-pdf")).toBeNull();
+    expect(getLink("ebook-pdf")).toMatch(/^\/__l5e\/assets-v1\/.*\.pdf$/);
     expect(getLink("aula-3-slides")).toBeNull();
   });
   it.each(["slides", "audio", "video-resumo", "infografico", "mapa-mental"])("disponibiliza %s da Aula 01", (tipo) => {
