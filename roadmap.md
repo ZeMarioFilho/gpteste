@@ -1,2 +1,2 @@
-- [x] Replicar as revisões dos PDFs nos capítulos 1 e 2, preservando a leitura e os endereços existentes.
-- [x] Conferir conteúdo, navegação e apresentação dos dois capítulos.
+- [x] Quiz & Simulados: banco, prática, simulados, desempenho, revisão, cadastro por e-mail, importação e painel admin.
+- [ ] Substituir as 6 questões de exemplo pelo banco oficial do professor (aguarda a planilha preenchida).

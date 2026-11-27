@@ -124,7 +124,7 @@ export function incompletude(q: { tags: string[]; alternativas: { explicacao: st
   return f;
 }
 
-export type Filtro = { capitulos: number[]; assunto?: string; dificuldade?: string };
+export type Filtro = { capitulos: number[]; assunto?: string | undefined; dificuldade?: string | undefined };
 /** Chave do ciclo de não repetição: cada combinação de filtros tem seu próprio ciclo. */
 export function filterKey(f: Filtro): string {
   const caps = [...new Set(f.capitulos)].sort((a, b) => a - b);

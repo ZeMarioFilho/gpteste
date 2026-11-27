@@ -150,13 +150,13 @@ function Importar() {
         if (!Array.isArray(j.questions)) throw new Error("O JSON precisa ter a lista \"questions\", como no modelo.");
         raw = j.questions;
       } else {
-        const { default: readXlsx } = await import("read-excel-file/browser");
-        const rows = await readXlsx(file, { sheet: "Questoes" });
+        const { readSheet } = await import("read-excel-file/browser");
+        const rows = await readSheet(file, "Questoes");
         const [header, ...body] = rows;
         if (!header?.includes("id") || !header.includes("alternativa_A")) throw new Error("A aba \"Questoes\" precisa ter as colunas do modelo.");
         raw = body
-          .filter((r) => r.some((c) => c != null && String(c).trim() !== ""))
-          .map((r) => rowToJson(Object.fromEntries(header.map((h, i) => [String(h), r[i]]))));
+          .filter((r) => r.some((c: unknown) => c != null && String(c).trim() !== ""))
+          .map((r) => rowToJson(Object.fromEntries(header.map((h: unknown, i: number) => [String(h), r[i]]))));
       }
       const v = validateQuestions(raw);
       const existentes = await checkIds({ data: { ids: v.validas.map((q) => q.id) } });
@@ -218,7 +218,8 @@ function Importar() {
 
 function Consentimentos() {
   const get = useServerFn(consentListFn);
-  const { data = [] } = useQuery({ queryKey: ["admin-consent"], queryFn: () => get() });
+  const { data: consentData } = useQuery({ queryKey: ["admin-consent"], queryFn: () => get() });
+  const data = consentData ?? [];
   return (
     <section className="mt-12">
       <h2 className="text-3xl text-primary">Alunos que autorizaram comunicações · {data.length}</h2>
