@@ -10,21 +10,35 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as EbookRouteImport } from './routes/ebook'
 import { Route as MateriaisRouteImport } from './routes/materiais'
 import { Route as PlanoDeEnsinoRouteImport } from './routes/plano-de-ensino'
+import { Route as QuizRouteImport } from './routes/quiz'
 import { Route as ReferenciasRouteImport } from './routes/referencias'
 import { Route as AulasIndexRouteImport } from './routes/aulas.index'
 import { Route as AulasAulaRouteImport } from './routes/aulas.$aula'
 import { Route as EbookIndexRouteImport } from './routes/ebook.index'
 import { Route as EbookBuscaRouteImport } from './routes/ebook.busca'
+import { Route as QuizIndexRouteImport } from './routes/quiz.index'
+import { Route as QuizCadastroRouteImport } from './routes/quiz.cadastro'
+import { Route as QuizDesempenhoRouteImport } from './routes/quiz.desempenho'
+import { Route as QuizPraticarRouteImport } from './routes/quiz.praticar'
+import { Route as QuizRevisarRouteImport } from './routes/quiz.revisar'
 import { Route as EbookCapituloIndexRouteImport } from './routes/ebook.$capitulo.index'
 import { Route as EbookCapituloSecaoRouteImport } from './routes/ebook.$capitulo.$secao'
+import { Route as QuizSimuladoIndexRouteImport } from './routes/quiz.simulado.index'
+import { Route as QuizSimuladoIdRouteImport } from './routes/quiz.simulado.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContatoRoute = ContatoRouteImport.update({
@@ -45,6 +59,11 @@ const MateriaisRoute = MateriaisRouteImport.update({
 const PlanoDeEnsinoRoute = PlanoDeEnsinoRouteImport.update({
   id: '/plano-de-ensino',
   path: '/plano-de-ensino',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuizRoute = QuizRouteImport.update({
+  id: '/quiz',
+  path: '/quiz',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReferenciasRoute = ReferenciasRouteImport.update({
@@ -72,6 +91,31 @@ const EbookBuscaRoute = EbookBuscaRouteImport.update({
   path: '/busca',
   getParentRoute: () => EbookRoute,
 } as any)
+const QuizIndexRoute = QuizIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => QuizRoute,
+} as any)
+const QuizCadastroRoute = QuizCadastroRouteImport.update({
+  id: '/cadastro',
+  path: '/cadastro',
+  getParentRoute: () => QuizRoute,
+} as any)
+const QuizDesempenhoRoute = QuizDesempenhoRouteImport.update({
+  id: '/desempenho',
+  path: '/desempenho',
+  getParentRoute: () => QuizRoute,
+} as any)
+const QuizPraticarRoute = QuizPraticarRouteImport.update({
+  id: '/praticar',
+  path: '/praticar',
+  getParentRoute: () => QuizRoute,
+} as any)
+const QuizRevisarRoute = QuizRevisarRouteImport.update({
+  id: '/revisar',
+  path: '/revisar',
+  getParentRoute: () => QuizRoute,
+} as any)
 const EbookCapituloIndexRoute = EbookCapituloIndexRouteImport.update({
   id: '/$capitulo/',
   path: '/$capitulo/',
@@ -82,99 +126,163 @@ const EbookCapituloSecaoRoute = EbookCapituloSecaoRouteImport.update({
   path: '/$capitulo/$secao',
   getParentRoute: () => EbookRoute,
 } as any)
+const QuizSimuladoIndexRoute = QuizSimuladoIndexRouteImport.update({
+  id: '/simulado/',
+  path: '/simulado/',
+  getParentRoute: () => QuizRoute,
+} as any)
+const QuizSimuladoIdRoute = QuizSimuladoIdRouteImport.update({
+  id: '/simulado/$id',
+  path: '/simulado/$id',
+  getParentRoute: () => QuizRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
   '/contato': typeof ContatoRoute
   '/ebook': typeof EbookRouteWithChildren
   '/materiais': typeof MateriaisRoute
   '/plano-de-ensino': typeof PlanoDeEnsinoRoute
+  '/quiz': typeof QuizRouteWithChildren
   '/referencias': typeof ReferenciasRoute
   '/aulas/$aula': typeof AulasAulaRoute
   '/ebook/busca': typeof EbookBuscaRoute
+  '/quiz/cadastro': typeof QuizCadastroRoute
+  '/quiz/desempenho': typeof QuizDesempenhoRoute
+  '/quiz/praticar': typeof QuizPraticarRoute
+  '/quiz/revisar': typeof QuizRevisarRoute
   '/aulas/': typeof AulasIndexRoute
   '/ebook/': typeof EbookIndexRoute
+  '/quiz/': typeof QuizIndexRoute
   '/ebook/$capitulo/$secao': typeof EbookCapituloSecaoRoute
+  '/quiz/simulado/$id': typeof QuizSimuladoIdRoute
   '/ebook/$capitulo/': typeof EbookCapituloIndexRoute
+  '/quiz/simulado/': typeof QuizSimuladoIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
   '/contato': typeof ContatoRoute
   '/materiais': typeof MateriaisRoute
   '/plano-de-ensino': typeof PlanoDeEnsinoRoute
   '/referencias': typeof ReferenciasRoute
   '/aulas/$aula': typeof AulasAulaRoute
   '/ebook/busca': typeof EbookBuscaRoute
+  '/quiz/cadastro': typeof QuizCadastroRoute
+  '/quiz/desempenho': typeof QuizDesempenhoRoute
+  '/quiz/praticar': typeof QuizPraticarRoute
+  '/quiz/revisar': typeof QuizRevisarRoute
   '/aulas': typeof AulasIndexRoute
   '/ebook': typeof EbookIndexRoute
+  '/quiz': typeof QuizIndexRoute
   '/ebook/$capitulo/$secao': typeof EbookCapituloSecaoRoute
+  '/quiz/simulado/$id': typeof QuizSimuladoIdRoute
   '/ebook/$capitulo': typeof EbookCapituloIndexRoute
+  '/quiz/simulado': typeof QuizSimuladoIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
   '/contato': typeof ContatoRoute
   '/ebook': typeof EbookRouteWithChildren
   '/materiais': typeof MateriaisRoute
   '/plano-de-ensino': typeof PlanoDeEnsinoRoute
+  '/quiz': typeof QuizRouteWithChildren
   '/referencias': typeof ReferenciasRoute
   '/aulas/$aula': typeof AulasAulaRoute
   '/ebook/busca': typeof EbookBuscaRoute
+  '/quiz/cadastro': typeof QuizCadastroRoute
+  '/quiz/desempenho': typeof QuizDesempenhoRoute
+  '/quiz/praticar': typeof QuizPraticarRoute
+  '/quiz/revisar': typeof QuizRevisarRoute
   '/aulas/': typeof AulasIndexRoute
   '/ebook/': typeof EbookIndexRoute
+  '/quiz/': typeof QuizIndexRoute
   '/ebook/$capitulo/$secao': typeof EbookCapituloSecaoRoute
+  '/quiz/simulado/$id': typeof QuizSimuladoIdRoute
   '/ebook/$capitulo/': typeof EbookCapituloIndexRoute
+  '/quiz/simulado/': typeof QuizSimuladoIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/admin'
     | '/contato'
     | '/ebook'
     | '/materiais'
     | '/plano-de-ensino'
+    | '/quiz'
     | '/referencias'
     | '/aulas/$aula'
     | '/ebook/busca'
+    | '/quiz/cadastro'
+    | '/quiz/desempenho'
+    | '/quiz/praticar'
+    | '/quiz/revisar'
     | '/aulas/'
     | '/ebook/'
+    | '/quiz/'
     | '/ebook/$capitulo/$secao'
+    | '/quiz/simulado/$id'
     | '/ebook/$capitulo/'
+    | '/quiz/simulado/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/admin'
     | '/contato'
     | '/materiais'
     | '/plano-de-ensino'
     | '/referencias'
     | '/aulas/$aula'
     | '/ebook/busca'
+    | '/quiz/cadastro'
+    | '/quiz/desempenho'
+    | '/quiz/praticar'
+    | '/quiz/revisar'
     | '/aulas'
     | '/ebook'
+    | '/quiz'
     | '/ebook/$capitulo/$secao'
+    | '/quiz/simulado/$id'
     | '/ebook/$capitulo'
+    | '/quiz/simulado'
   id:
     | '__root__'
     | '/'
+    | '/admin'
     | '/contato'
     | '/ebook'
     | '/materiais'
     | '/plano-de-ensino'
+    | '/quiz'
     | '/referencias'
     | '/aulas/$aula'
     | '/ebook/busca'
+    | '/quiz/cadastro'
+    | '/quiz/desempenho'
+    | '/quiz/praticar'
+    | '/quiz/revisar'
     | '/aulas/'
     | '/ebook/'
+    | '/quiz/'
     | '/ebook/$capitulo/$secao'
+    | '/quiz/simulado/$id'
     | '/ebook/$capitulo/'
+    | '/quiz/simulado/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
   ContatoRoute: typeof ContatoRoute
   EbookRoute: typeof EbookRouteWithChildren
   MateriaisRoute: typeof MateriaisRoute
   PlanoDeEnsinoRoute: typeof PlanoDeEnsinoRoute
+  QuizRoute: typeof QuizRouteWithChildren
   ReferenciasRoute: typeof ReferenciasRoute
   AulasAulaRoute: typeof AulasAulaRoute
   AulasIndexRoute: typeof AulasIndexRoute
@@ -187,6 +295,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contato': {
@@ -215,6 +330,13 @@ declare module '@tanstack/react-router' {
       path: '/plano-de-ensino'
       fullPath: '/plano-de-ensino'
       preLoaderRoute: typeof PlanoDeEnsinoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quiz': {
+      id: '/quiz'
+      path: '/quiz'
+      fullPath: '/quiz'
+      preLoaderRoute: typeof QuizRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/referencias': {
@@ -252,6 +374,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EbookBuscaRouteImport
       parentRoute: typeof EbookRoute
     }
+    '/quiz/': {
+      id: '/quiz/'
+      path: '/'
+      fullPath: '/quiz/'
+      preLoaderRoute: typeof QuizIndexRouteImport
+      parentRoute: typeof QuizRoute
+    }
+    '/quiz/cadastro': {
+      id: '/quiz/cadastro'
+      path: '/cadastro'
+      fullPath: '/quiz/cadastro'
+      preLoaderRoute: typeof QuizCadastroRouteImport
+      parentRoute: typeof QuizRoute
+    }
+    '/quiz/desempenho': {
+      id: '/quiz/desempenho'
+      path: '/desempenho'
+      fullPath: '/quiz/desempenho'
+      preLoaderRoute: typeof QuizDesempenhoRouteImport
+      parentRoute: typeof QuizRoute
+    }
+    '/quiz/praticar': {
+      id: '/quiz/praticar'
+      path: '/praticar'
+      fullPath: '/quiz/praticar'
+      preLoaderRoute: typeof QuizPraticarRouteImport
+      parentRoute: typeof QuizRoute
+    }
+    '/quiz/revisar': {
+      id: '/quiz/revisar'
+      path: '/revisar'
+      fullPath: '/quiz/revisar'
+      preLoaderRoute: typeof QuizRevisarRouteImport
+      parentRoute: typeof QuizRoute
+    }
     '/ebook/$capitulo/': {
       id: '/ebook/$capitulo/'
       path: '/$capitulo'
@@ -265,6 +422,20 @@ declare module '@tanstack/react-router' {
       fullPath: '/ebook/$capitulo/$secao'
       preLoaderRoute: typeof EbookCapituloSecaoRouteImport
       parentRoute: typeof EbookRoute
+    }
+    '/quiz/simulado/': {
+      id: '/quiz/simulado/'
+      path: '/simulado'
+      fullPath: '/quiz/simulado/'
+      preLoaderRoute: typeof QuizSimuladoIndexRouteImport
+      parentRoute: typeof QuizRoute
+    }
+    '/quiz/simulado/$id': {
+      id: '/quiz/simulado/$id'
+      path: '/simulado/$id'
+      fullPath: '/quiz/simulado/$id'
+      preLoaderRoute: typeof QuizSimuladoIdRouteImport
+      parentRoute: typeof QuizRoute
     }
   }
 }
@@ -285,12 +456,36 @@ const EbookRouteChildren: EbookRouteChildren = {
 
 const EbookRouteWithChildren = EbookRoute._addFileChildren(EbookRouteChildren)
 
+interface QuizRouteChildren {
+  QuizCadastroRoute: typeof QuizCadastroRoute
+  QuizDesempenhoRoute: typeof QuizDesempenhoRoute
+  QuizPraticarRoute: typeof QuizPraticarRoute
+  QuizRevisarRoute: typeof QuizRevisarRoute
+  QuizIndexRoute: typeof QuizIndexRoute
+  QuizSimuladoIdRoute: typeof QuizSimuladoIdRoute
+  QuizSimuladoIndexRoute: typeof QuizSimuladoIndexRoute
+}
+
+const QuizRouteChildren: QuizRouteChildren = {
+  QuizCadastroRoute: QuizCadastroRoute,
+  QuizDesempenhoRoute: QuizDesempenhoRoute,
+  QuizPraticarRoute: QuizPraticarRoute,
+  QuizRevisarRoute: QuizRevisarRoute,
+  QuizIndexRoute: QuizIndexRoute,
+  QuizSimuladoIdRoute: QuizSimuladoIdRoute,
+  QuizSimuladoIndexRoute: QuizSimuladoIndexRoute,
+}
+
+const QuizRouteWithChildren = QuizRoute._addFileChildren(QuizRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
   ContatoRoute: ContatoRoute,
   EbookRoute: EbookRouteWithChildren,
   MateriaisRoute: MateriaisRoute,
   PlanoDeEnsinoRoute: PlanoDeEnsinoRoute,
+  QuizRoute: QuizRouteWithChildren,
   ReferenciasRoute: ReferenciasRoute,
   AulasAulaRoute: AulasAulaRoute,
   AulasIndexRoute: AulasIndexRoute,

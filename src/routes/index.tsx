@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpen, CalendarDays, FileText, Library } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarDays, FileText, Library, ListChecks } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -20,6 +20,7 @@ const cards = [
   { to: "/aulas", icon: CalendarDays, title: "Aulas", text: "Datas, horários e conteúdos dos quatro encontros." },
   { to: "/materiais", icon: Library, title: "Materiais", text: "Slides, áudios, vídeos, infográficos e mapas mentais." },
   { to: "/plano-de-ensino", icon: FileText, title: "Plano de Ensino", text: "Ementa, conteúdo programático e bibliografia." },
+  { to: "/quiz", icon: ListChecks, title: "Quiz & Simulados", text: "Teste seus conhecimentos, pratique questões e acompanhe sua evolução na disciplina." },
 ] as const;
 
 function Index() {
@@ -43,7 +44,7 @@ function Index() {
       </section>
 
       <section className="relative mx-auto -mt-24 w-full max-w-6xl px-5 pb-20">
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {cards.map(({ to, icon: Icon, title, text }) => (
             <li key={to}>
               <Link to={to} className="group flex h-full flex-col rounded-lg border-t-4 border-lavender bg-card p-6 shadow-lg transition-transform hover:-translate-y-1">
