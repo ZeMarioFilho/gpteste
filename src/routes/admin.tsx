@@ -62,6 +62,16 @@ function Admin() {
   );
 }
 
+function DownloadIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 3v12" />
+      <path d="m7 10 5 5 5-5" />
+      <path d="M5 21h14" />
+    </svg>
+  );
+}
+
 function SignIn() {
   const [err, setErr] = useState<string | null>(null);
   const go = async (p: "google" | "lovable") => {
@@ -186,6 +196,24 @@ function Importar() {
     <section className="mt-12">
       <h2 className="text-3xl text-primary">Importar questões</h2>
       <p className="mt-2 text-sm text-muted-foreground">Envie a planilha modelo (aba “Questoes”) ou o JSON de importação. Nada é gravado antes da sua confirmação.</p>
+      <div className="mt-4 flex flex-wrap gap-3">
+        <a
+          href="/modelo-banco-questoes-quiz.xlsx"
+          download="Modelo_Banco_Questoes_Quiz.xlsx"
+          className="inline-flex h-10 items-center gap-2 rounded-md border border-[#747775] bg-white px-4 text-sm font-medium text-[#1F1F1F] transition-colors hover:bg-white/90"
+        >
+          <DownloadIcon />
+          Baixar modelo em planilha (.xlsx)
+        </a>
+        <a
+          href="/modelo-importacao-quiz.json"
+          download="modelo_importacao_quiz.json"
+          className="inline-flex h-10 items-center gap-2 rounded-md border border-[#747775] bg-white px-4 text-sm font-medium text-[#1F1F1F] transition-colors hover:bg-white/90"
+        >
+          <DownloadIcon />
+          Baixar modelo em JSON
+        </a>
+      </div>
       <input type="file" accept=".xlsx,.json" className="mt-4 block text-sm" aria-label="Arquivo de questões" onChange={(e) => { const f = e.target.files?.[0]; if (f) void onFile(f); }} />
       {erro && <p className="mt-3 text-destructive">{erro}</p>}
       {resultado && <p className="mt-3 font-semibold text-success">Importação concluída: {resultado}</p>}

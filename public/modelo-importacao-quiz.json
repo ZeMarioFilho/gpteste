@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "source": "ebook",
+  "questions": [
+    {
+      "id": "GPTEST-00001",
+      "capitulo": 2,
+      "secao": "2.3",
+      "assunto": "Tema da questão",
+      "tags": [
+        "tag1",
+        "tag2"
+      ],
+      "enunciado": "Insira aqui o enunciado completo da questão.",
+      "alternativas": [
+        {
+          "codigo": "A",
+          "texto": "Texto da alternativa A",
+          "explicacao": "Explique por que esta alternativa está correta ou incorreta."
+        },
+        {
+          "codigo": "B",
+          "texto": "Texto da alternativa B",
+          "explicacao": "Explique por que esta alternativa está correta ou incorreta."
+        },
+        {
+          "codigo": "C",
+          "texto": "Texto da alternativa C",
+          "explicacao": "Explique por que esta alternativa está correta ou incorreta."
+        },
+        {
+          "codigo": "D",
+          "texto": "Texto da alternativa D",
+          "explicacao": "Explique por que esta alternativa está correta ou incorreta."
+        },
+        {
+          "codigo": "E",
+          "texto": "Texto da alternativa E",
+          "explicacao": "Explique por que esta alternativa está correta ou incorreta."
+        }
+      ],
+      "resposta_correta": "A",
+      "dificuldade": "Intermediaria",
+      "nivel_cognitivo": "Aplicar",
+      "referencia_ebook": "Capítulo 2, seção 2.3",
+      "pagina_ebook": null,
+      "status": "Publicada",
+      "observacoes": "Exemplo de estrutura; substituir por conteúdo validado do e-book."
+    }
+  ]
+}
