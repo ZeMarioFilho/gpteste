@@ -52,6 +52,9 @@ describe("banco de questões", () => {
 });
 
 describe("simulados e não repetição", () => {
+  it.each(["Facil", "Intermediaria", "Dificil"])("inclui a dificuldade %s no filtro combinado", (dificuldade) => {
+    expect(filterKey({ capitulos: [2], assunto: "Objetivos", dificuldade })).toBe(`cap-2|a-Objetivos|d-${dificuldade}`);
+  });
   it("nota proporcional de 0 a 10", () => {
     expect(nota(7, 10)).toBe(7);
     expect(nota(15, 20)).toBe(7.5);

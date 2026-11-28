@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { CAPITULOS, QuestionMeta, QuestionOptions, type Gabarito } from "@/components/quiz/QuestionView";
 import { useQuizStudent } from "@/hooks/use-quiz-student";
 import { answerPracticeFn, assuntosFn, nextPracticeFn, toggleMarkFn } from "@/lib/quiz.functions";
+import { DIFICULDADES, DIFICULDADE_LABEL } from "@/lib/quiz-schema";
 
 export const Route = createFileRoute("/quiz/praticar")({
   head: () => ({
@@ -28,6 +29,7 @@ function Praticar() {
   const studentId = useQuizStudent();
   const [cap, setCap] = useState("");
   const [assunto, setAssunto] = useState("");
+  const [dificuldade, setDificuldade] = useState<"" | (typeof DIFICULDADES)[number]>("");
   const [current, setCurrent] = useState<Next | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const [result, setResult] = useState<(Gabarito & { correct: boolean }) | null>(null);
@@ -40,15 +42,26 @@ function Praticar() {
   const mark = useServerFn(toggleMarkFn);
 
   const nextM = useMutation({
-    mutationFn: () => next({ data: { studentId: studentId!, filtro: { capitulos: cap ? [Number(cap)] : [], ...(assunto ? { assunto } : {}) } } }),
+    mutationFn: () => {
+      if (!studentId) throw new Error("Aguarde a identificação da sessão.");
+      return next({ data: { studentId, filtro: { capitulos: cap ? [Number(cap)] : [], ...(assunto ? { assunto } : {}), ...(dificuldade ? { dificuldade } : {}) } } });
+    },
     onSuccess: (r) => { setCurrent(r); setSelected(null); setResult(null); setMarked(false); },
   });
   const answerM = useMutation({
-    mutationFn: () => answer({ data: { studentId: studentId!, questionId: current!.question!.id, version: current!.question!.version, selected: selected! } }),
+    mutationFn: () => {
+      const question = current?.question;
+      if (!studentId || !question || !selected) throw new Error("Selecione uma resposta antes de continuar.");
+      return answer({ data: { studentId, questionId: question.id, version: question.version, selected } });
+    },
     onSuccess: (r) => setResult(r),
   });
   const markM = useMutation({
-    mutationFn: (on: boolean) => mark({ data: { studentId: studentId!, questionId: current!.question!.id, on } }),
+    mutationFn: (on: boolean) => {
+      const question = current?.question;
+      if (!studentId || !question) throw new Error("Selecione uma questão antes de continuar.");
+      return mark({ data: { studentId, questionId: question.id, on } });
+    },
     onSuccess: (_r, on) => setMarked(on),
   });
 
@@ -67,9 +80,19 @@ function Praticar() {
         </label>
         <label className="flex flex-col gap-1 text-sm font-medium">
           Assunto
-          <select className="h-10 max-w-xs rounded-md border bg-background px-3" value={assunto} onChange={(e) => setAssunto(e.target.value)}>
+          <select className="h-10 w-full max-w-xs rounded-md border bg-background px-3" value={assunto} onChange={(e) => setAssunto(e.target.value)}>
             <option value="">Todos os assuntos</option>
             {assuntosDoCap.map((a) => <option key={a.assunto} value={a.assunto}>{a.assunto}</option>)}
+          </select>
+        </label>
+        <label className="flex flex-col gap-1 text-sm font-medium">
+          Dificuldade
+          <select className="h-10 rounded-md border bg-background px-3" value={dificuldade} onChange={(e) => {
+            const value = e.target.value;
+            setDificuldade(DIFICULDADES.find((d) => d === value) ?? "");
+          }}>
+            <option value="">Todas as dificuldades</option>
+            {DIFICULDADES.map((d) => <option key={d} value={d}>{DIFICULDADE_LABEL[d]}</option>)}
           </select>
         </label>
         <Button onClick={() => nextM.mutate()} disabled={!studentId || nextM.isPending}>
